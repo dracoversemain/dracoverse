@@ -1,0 +1,2164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GG7CQ1TL2G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-GG7CQ1TL2G');
+</script>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="rag.jpg">
+    <link rel="icon" type="image/png" sizes="16x16" href="rag.jpg">
+    <link rel="shortcut icon" href="favicon.ico">
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1307099726971871"
+     crossorigin="anonymous"></script>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>DracoVerse — Knowledge Reimagined</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet"/>
+<style>
+  /* ===== DracoVerse Hero Card Fix ===== */
+
+.glassCard{
+    width:min(1250px, 100%);
+    max-width:100%;
+}
+
+.heroInner{
+    width:100%;
+    max-width:1250px;
+    padding:0 12px;
+    margin:auto;
+}
+
+@media (max-width:1024px){
+    .glassCard{
+        grid-template-columns:1fr;
+        min-height:auto;
+    }
+
+    .cardLeft,
+    .cardRight{
+        padding:40px 30px;
+    }
+}
+
+@media (max-width:768px){
+    .glassCard{
+        border-radius:28px;
+    }
+
+    .cardLeft,
+    .cardRight{
+        padding:28px 22px;
+    }
+
+    .heroTitle{
+        font-size:clamp(2.5rem,10vw,4rem);
+        line-height:1;
+    }
+
+    .heroDesc{
+        max-width:100%;
+    }
+}
+
+@media (max-width:480px){
+    .heroInner{
+        padding:0;
+    }
+
+    .glassCard{
+        border-radius:22px;
+    }
+
+    .cardLeft,
+    .cardRight{
+        padding:22px 16px;
+    }
+
+    .heroBadge{
+        font-size:10px;
+        padding:6px 12px;
+    }
+
+    .heroTitle{
+        font-size:2.2rem;
+        letter-spacing:-1px;
+    }
+
+    .heroCtas{
+        flex-direction:column;
+    }
+
+    .heroCtas .btn{
+        width:100%;
+        justify-content:center;
+    }
+
+    .miniStatRow{
+        grid-template-columns:1fr;
+    }
+}
+  /* =========================================
+   UNIVERSAL RESPONSIVE IMPROVEMENTS
+   ========================================= */
+
+/* Prevent horizontal overflow everywhere */
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Fluid containers */
+.glassCard,
+.heroInner,
+.statsGrid,
+.footerGrid,
+.featureRow,
+.section > div {
+  width: 100%;
+  max-width: 1250px;
+  margin-inline: auto;
+}
+
+/* Better scaling typography */
+.heroTitle {
+  font-size: clamp(2.4rem, 7vw, 5rem);
+}
+
+.sectionTitle {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+}
+
+.heroDesc,
+.sectionSub {
+  font-size: clamp(0.9rem, 2vw, 1.05rem);
+}
+
+/* Flexible images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =========================================
+   LARGE DESKTOPS / 4K
+   ========================================= */
+@media (min-width: 1600px) {
+  .glassCard {
+    max-width: 1400px;
+  }
+
+  .heroInner {
+    max-width: 1450px;
+  }
+}
+
+/* =========================================
+   LAPTOPS
+   ========================================= */
+@media (max-width: 1200px) {
+  .glassCard {
+    width: 100%;
+  }
+
+  .cardLeft,
+  .cardRight {
+    padding: 40px;
+  }
+}
+
+/* =========================================
+   TABLETS
+   ========================================= */
+@media (max-width: 992px) {
+  .glassCard {
+    grid-template-columns: 1fr;
+  }
+
+  .cardRight {
+    border-left: none;
+    border-top: 1px solid rgba(255,255,255,.5);
+  }
+
+  .featureRow {
+    grid-template-columns: 1fr;
+  }
+
+  .miniStatRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================================
+   MOBILE DEVICES
+   ========================================= */
+@media (max-width: 768px) {
+
+  nav {
+    width: calc(100% - 20px);
+    padding: 12px 16px;
+  }
+
+  .hero {
+    padding-top: 110px;
+  }
+
+  .cardLeft,
+  .cardRight {
+    padding: 28px 22px;
+  }
+
+  .heroCtas {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .heroCtas .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .miniStatRow {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .blogCard,
+  .newsCard {
+    min-width: 85vw;
+    max-width: 85vw;
+  }
+
+  .pollOption {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nlForm {
+    flex-direction: column;
+  }
+
+  .nlBtn,
+  .nlInput {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   SMALL PHONES
+   ========================================= */
+@media (max-width: 480px) {
+
+  .hero {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .cardLeft,
+  .cardRight {
+    padding: 22px 16px;
+  }
+
+  .heroBadge {
+    font-size: 10px;
+  }
+
+  .miniStatRow {
+    grid-template-columns: 1fr;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .searchInput {
+    font-size: 14px;
+  }
+
+  .blogCard,
+  .newsCard {
+    min-width: 92vw;
+    max-width: 92vw;
+  }
+
+  .featureCard {
+    padding: 24px;
+  }
+
+  .modalBox {
+    padding: 22px;
+  }
+
+  .toast {
+    max-width: 90vw;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL DEVICES
+   ========================================= */
+@media (max-width: 360px) {
+
+  .heroTitle {
+    font-size: 2rem;
+    letter-spacing: -1px;
+  }
+
+  .sectionTitle {
+    font-size: 1.5rem;
+  }
+
+  .navLogo {
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 12px 18px;
+  }
+}
+
+/* =========================================
+   LANDSCAPE PHONES
+   ========================================= */
+@media (max-height: 500px) and (orientation: landscape) {
+
+  .hero {
+    min-height: auto;
+    padding: 120px 20px 60px;
+  }
+
+  .heroScroll {
+    display: none;
+  }
+
+  .glassCard {
+    min-height: auto;
+  }
+}
+
+/* =========================================
+   FOLDABLE DEVICES
+   ========================================= */
+@media (max-width: 720px) {
+  .blobWrap {
+    display: none;
+  }
+
+  .glassCard {
+    border-radius: 24px;
+  }
+}
+
+/* =========================================
+   SAFE AREA SUPPORT (iPhone Notch)
+   ========================================= */
+body {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+nav {
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+
+/* =========================================
+   TOUCH IMPROVEMENTS
+   ========================================= */
+@media (hover: none) {
+
+  .blogCard:hover,
+  .newsCard:hover,
+  .featureCard:hover,
+  .miniStat:hover {
+    transform: none;
+  }
+
+  .btn,
+  .tab,
+  .arrowBtn,
+  .pollOption,
+  .navLink {
+    min-height: 45px;
+  }
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --white:#ffffff;
+  --offwhite:#f5f6f7;
+  --light:#e8eef7;
+  --dark:#0f1419;
+  --darker:#020409;
+  --card-dark:#1a1f2e;
+  --mid:#2a3142;
+  --blue:#3b5bdb;
+  --blue-light:#4f7fff;
+  --purple:#6c2d9f;
+  --accent:#e63946;
+  --gold:#f4a261;
+  --gradient:linear-gradient(135deg,#3b5bdb,#6c2d9f);
+  --border-light:rgba(0,0,0,0.12);
+  --border-dark:rgba(255,255,255,0.15);
+  --shadow:0 12px 40px rgba(59,91,219,0.18);
+  --text-dark:#0f1419;
+  --text-light:#ffffff;
+
+  /* page background tokens (used by theme toggle) */
+  --page-bg-1:#ffffff;
+  --page-bg-2:#f8fafb;
+  --page-bg-3:#f0f2f7;
+  --page-bg-4:#0f1419;
+  --text-main:#0f1419;
+
+  /* smooth global easing */
+  --ease-smooth: cubic-bezier(.16,1,.3,1);
+  --ease-snap: cubic-bezier(.34,1.56,.64,1);
+}
+
+/* ============================================================
+   GLOBAL BUTTER-SMOOTH MOTION LAYER
+   ============================================================ */
+*{
+  transition-timing-function: var(--ease-smooth);
+}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--white);
+  color:var(--dark);
+  overflow-x:hidden;
+  transition: background-color .5s var(--ease-smooth), color .5s var(--ease-smooth);
+}
+body::-webkit-scrollbar{width:6px;}
+body::-webkit-scrollbar-thumb{background:var(--gradient);border-radius:3px;}
+
+/* Smoother, GPU-accelerated hover transforms across interactive elements */
+.btn,.navCta,.navLink,.tab,.arrowBtn,.miniStat,.hFeat,.blogCard,.newsCard,
+.featureCard,.likeBtn,.pollOption,#backTop,.modalClose,.modalBtn,.nlBtn,
+.searchInput,.searchResultItem,.statItem,.bookmarkBtn,.themeToggle,.cmdkBtn{
+  transition: transform .45s var(--ease-smooth), box-shadow .45s var(--ease-smooth),
+              background .35s var(--ease-smooth), border-color .35s var(--ease-smooth),
+              color .35s var(--ease-smooth), opacity .35s var(--ease-smooth);
+  will-change: transform;
+  backface-visibility:hidden;
+}
+.blogCard:hover,.newsCard:hover{transform:translateY(-10px) scale(1.012);}
+.featureCard:hover{transform:translateY(-8px) scale(1.01);}
+.miniStat:hover{transform:translateY(-4px) scale(1.02);}
+.btn:hover,.navCta:hover{transform:translateY(-3px) scale(1.015);}
+.tab:hover{transform:translateY(-1px);}
+.arrowBtn:hover{transform:scale(1.08);}
+#backTop:hover{transform:translateY(-3px) scale(1.08);}
+.likeBtn:hover{transform:scale(1.18) rotate(-6deg);}
+
+/* Smooth tap feedback */
+.btn:active,.navCta:active,.tab:active,.arrowBtn:active,.likeBtn:active,
+.pollOption:active,.hFeat:active,.featureCard:active,.blogCard:active,.newsCard:active{
+  transform:scale(0.97) !important;
+  transition: transform .12s var(--ease-smooth);
+}
+
+/* ── BG ── */
+.heroBg{
+  position:fixed;inset:0;z-index:-2;
+  background:
+    radial-gradient(ellipse 90% 70% at 5% 0%,rgba(79,140,255,0.13),transparent 70%),
+    radial-gradient(ellipse 70% 60% at 95% 100%,rgba(124,77,255,0.11),transparent 70%),
+    linear-gradient(180deg,var(--page-bg-1) 0%,var(--page-bg-2) 35%,var(--page-bg-3) 60%,var(--page-bg-4) 100%);
+  transition: background .6s var(--ease-smooth);
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:14px;left:50%;transform:translateX(-50%);
+  z-index:900;width:calc(100% - 32px);max-width:1200px;
+  background:rgba(255,255,255,0.8);backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,0.95);border-radius:18px;
+  padding:12px 24px;
+  display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 4px 24px rgba(79,140,255,0.1);transition:all 0.4s var(--ease-smooth);
+  gap:10px;
+}
+nav.scrolled{
+  background:rgba(5,8,22,0.92);border-color:rgba(255,255,255,0.07);
+  box-shadow:0 4px 24px rgba(0,0,0,0.5);
+}
+nav.scrolled .navLink{color:#aab4cc;}
+nav.scrolled .navLink:hover{color:white;background:rgba(255,255,255,0.07);}
+nav.scrolled .navLogo{/* stays gradient */}
+.navLogo{
+  font-family:'Syne',sans-serif;font-size:1.35rem;font-weight:800;
+  background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  letter-spacing:-0.5px;text-decoration:none;
+}
+.navLinks{display:flex;gap:4px;align-items:center;}
+.navLink{
+  color:#334155;text-decoration:none;font-size:13px;font-weight:500;
+  padding:8px 13px;border-radius:10px;transition:0.2s;
+}
+.navLink:hover{background:rgba(79,140,255,0.1);color:var(--blue);}
+.navCta{
+  background:var(--gradient);color:white;border:none;cursor:pointer;
+  padding:9px 20px;border-radius:10px;font-weight:600;font-size:13px;
+  font-family:'Inter',sans-serif;transition:0.3s;
+  box-shadow:0 4px 14px rgba(79,140,255,0.3);
+}
+.navCta:hover{box-shadow:0 8px 22px rgba(79,140,255,0.4);}
+.navMobileMenu{display:none;background:none;border:none;cursor:pointer;font-size:22px;color:#334155;}
+nav.scrolled .navMobileMenu{color:white;}
+
+/* ── NEW: theme toggle + command palette button ── */
+.navTools{display:flex;align-items:center;gap:8px;}
+.themeToggle,.cmdkBtn{
+  width:38px;height:38px;border-radius:12px;border:1.5px solid rgba(79,140,255,0.2);
+  background:rgba(79,140,255,0.07);color:var(--blue);cursor:pointer;font-size:16px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.cmdkBtn{width:auto;padding:0 12px;font-size:12px;font-weight:700;gap:6px;font-family:'Inter',sans-serif;}
+nav.scrolled .themeToggle,nav.scrolled .cmdkBtn{border-color:rgba(255,255,255,0.12);background:rgba(255,255,255,0.06);color:#cdd6f4;}
+.themeToggle:hover,.cmdkBtn:hover{background:var(--gradient);color:white;border-color:transparent;transform:translateY(-2px);}
+.kbdHint{font-size:10px;opacity:0.6;border:1px solid currentColor;border-radius:5px;padding:1px 5px;}
+
+/* ── DARK MODE ── */
+body.dark{--text-main:#e8edff;color:var(--text-main);}
+body.dark .sectionWhite{background:#0a0e1f;}
+body.dark .sectionLight{background:#0c1326;}
+body.dark .blogCard{background:#101830;border-color:rgba(79,140,255,0.18);}
+body.dark .blogTitle{color:#e8edff;}
+body.dark .blogDesc{color:#94a3b8;}
+body.dark .sectionTitle{ -webkit-text-fill-color:initial; }
+body.dark .sectionLight .sectionTitle,body.dark .sectionWhite .sectionTitle{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+body.dark .sectionSub{color:rgba(255,255,255,0.45);}
+body.dark .searchInput{background:#101830;color:#e8edff;border-color:rgba(79,140,255,0.2);}
+body.dark .tab{background:#101830;color:#94a3b8;border-color:rgba(79,140,255,0.15);}
+body.dark .featureCardLight{background:#101830;color:#e8edff;border-color:rgba(79,140,255,0.18);}
+body.dark .featureCardLight .featureDesc{color:#94a3b8;}
+body.dark .featureCardWarm{background:linear-gradient(135deg,#2a2210,#332c14);color:#e8edff;border-color:rgba(245,197,66,0.18);}
+body.dark .featureCardWarm .featureTitle,body.dark .featureCardWarm .featureDesc,body.dark .featureCardWarm .featureArrow{color:#f5d98a;}
+body.dark .glassCard{background:linear-gradient(135deg,rgba(16,24,48,0.88) 0%,rgba(13,19,38,0.88) 100%);border-color:rgba(79,140,255,0.18);}
+body.dark .heroDesc{color:#aab4cc;}
+body.dark .miniStat,body.dark .hFeat{background:rgba(16,24,48,0.75);border-color:rgba(79,140,255,0.15);}
+body.dark .hFeatTitle{color:#e8edff;}
+body.dark .modalBox{background:#101830;color:#e8edff;}
+body.dark .modalTitle{color:#e8edff;}
+body.dark .modalText{color:#94a3b8;}
+body.dark .toast{background:#101830;color:#e8edff;border-color:rgba(79,140,255,0.2);}
+body.dark #cmdkPalette .cmdkBox{background:#101830;color:#e8edff;}
+body.dark #cmdkInput{background:#0a0e1f;color:#e8edff;}
+body.dark .cmdkResult:hover{background:#1a2540;}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  padding:110px 24px 70px;position:relative;
+}
+.heroInner{width:100%;max-width:1100px;position:relative;}
+
+/* Orbiting blobs behind card */
+.blobWrap{
+  position:absolute;inset:-60px;z-index:-1;pointer-events:none;overflow:hidden;
+  border-radius:60px;
+}
+.blob{
+  position:absolute;border-radius:50%;filter:blur(50px);opacity:0.35;
+  animation:blobFloat ease-in-out infinite;
+}
+@keyframes blobFloat{
+  0%,100%{transform:translate(0,0) scale(1);}
+  33%{transform:translate(30px,-20px) scale(1.05);}
+  66%{transform:translate(-20px,30px) scale(0.96);}
+}
+
+/* The card itself - FIXED FOR RESPONSIVENESS */
+.glassCard{
+  background:linear-gradient(135deg,rgba(255,255,255,0.88) 0%,rgba(240,245,255,0.82) 100%);
+  backdrop-filter:blur(28px);
+  border:1.5px solid rgba(255,255,255,0.95);
+  border-radius:48px;
+  padding:0;
+  box-shadow:
+    0 0 0 1px rgba(79,140,255,0.08),
+    0 40px 100px rgba(79,140,255,0.14),
+    0 10px 30px rgba(0,0,0,0.06);
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:650px;
+  width:105%;
+  max-width:1200px;
+  margin:-30px;
+  animation:fadeUp 0.9s var(--ease-smooth) both;
+  transition: background .6s var(--ease-smooth), border-color .6s var(--ease-smooth);
+}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+
+/* left column */
+.cardLeft{
+  padding:64px 20px;
+  display:flex;flex-direction:column;justify-content:center;
+  position:relative;z-index:2;
+}
+.heroBadge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(79,140,255,0.1);border:1px solid rgba(79,140,255,0.22);
+  padding:7px 16px;border-radius:50px;font-size:12px;
+  color:var(--blue);font-weight:700;letter-spacing:0.5px;margin-bottom:28px;
+  width:fit-content;
+}
+.liveDot{
+  width:7px;height:7px;border-radius:50%;background:#51cf66;
+  animation:livePulse 1.5s ease-in-out infinite;display:inline-block;
+}
+@keyframes livePulse{0%,100%{box-shadow:0 0 0 0 rgba(81,207,102,0.5);}50%{box-shadow:0 0 0 6px rgba(81,207,102,0);}}
+.heroTitle{
+  font-family:'Syne',sans-serif;font-size:5rem;font-weight:800;
+  background:linear-gradient(135deg,#2563eb,#7c4dff,#4f8cff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  line-height:0.95;letter-spacing:-3px;margin-bottom:10px;
+  background-size:200% auto;
+  animation:gradientShift 6s ease-in-out infinite;
+}
+@keyframes gradientShift{0%,100%{background-position:0% 50%;}50%{background-position:100% 50%;}}
+.heroBy{
+  font-family:'Playfair Display',serif;font-style:italic;
+  font-size:1.15rem;color:#7c4dff;font-weight:600;letter-spacing:2px;
+  margin-bottom:20px;display:block;
+}
+.heroDesc{
+  font-size:1.05rem;color:#475569;line-height:1.75;margin-bottom:36px;
+  max-width:380px;transition:color .5s var(--ease-smooth);
+}
+.heroDesc strong{color:var(--blue);}
+.heroCtas{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{
+  padding:13px 26px;border-radius:13px;border:none;cursor:pointer;
+  font-weight:600;font-size:14px;font-family:'Inter',sans-serif;
+  transition:all 0.3s;display:inline-flex;align-items:center;gap:8px;
+  text-decoration:none;
+}
+.btnPrimary{
+  background:var(--gradient);color:white;
+  box-shadow:0 8px 22px rgba(79,140,255,0.35);
+}
+.btnPrimary:hover{box-shadow:0 14px 34px rgba(79,140,255,0.45);}
+.btnOutline{
+  background:transparent;border:2px solid rgba(79,140,255,0.3);color:var(--blue);
+}
+.btnOutline:hover{background:rgba(79,140,255,0.07);}
+.btnDark{background:var(--dark);color:white;}
+.btnDark:hover{background:#1a2235;}
+
+/* right column */
+.cardRight{
+  padding:30px 44px;
+  background:linear-gradient(145deg,rgba(79,140,255,0.06),rgba(124,77,255,0.08));
+  border-left:1.5px solid rgba(255,255,255,0.7);
+  display:flex;flex-direction:column;gap:18px;justify-content:center;
+  position:relative;overflow:hidden;
+}
+.cardRight::before{
+  content:'';position:absolute;
+  top:-80px;right:-60px;width:260px;height:260px;
+  background:radial-gradient(circle,rgba(124,77,255,0.12),transparent 70%);
+  border-radius:50%;pointer-events:none;
+}
+.cardRight::after{
+  content:'';position:absolute;
+  bottom:-60px;left:-40px;width:200px;height:200px;
+  background:radial-gradient(circle,rgba(79,140,255,0.1),transparent 70%);
+  border-radius:50%;pointer-events:none;
+}
+.miniStatRow{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:2;}
+.miniStat{
+  background:rgba(255,255,255,0.8);border:1px solid rgba(255,255,255,0.9);
+  border-radius:18px;padding:18px 16px;text-align:center;
+  box-shadow:0 4px 16px rgba(79,140,255,0.07);transition:0.3s;cursor:default;
+}
+.miniStat:hover{box-shadow:0 10px 28px rgba(79,140,255,0.14);}
+.miniStatNum{
+  font-family:'Syne',sans-serif;font-size:1.9rem;font-weight:800;
+  background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  display:block;
+}
+.miniStatLbl{font-size:11px;color:#64748b;margin-top:4px;font-weight:500;}
+.heroFeatures{position:relative;z-index:2;}
+.hFeat{
+  display:flex;align-items:center;gap:14px;
+  background:rgba(255,255,255,0.75);border:1px solid rgba(255,255,255,0.9);
+  border-radius:16px;padding:16px 18px;transition:0.3s;cursor:pointer;
+  text-decoration:none;color:inherit;
+}
+.hFeat:hover{background:rgba(255,255,255,0.95);transform:translateX(4px);box-shadow:0 8px 24px rgba(79,140,255,0.1);}
+.hFeatIcon{
+  width:44px;height:44px;border-radius:12px;
+  background:var(--gradient);display:flex;align-items:center;justify-content:center;
+  font-size:20px;flex-shrink:0;
+  box-shadow:0 4px 12px rgba(79,140,255,0.3);
+}
+.hFeatText{flex:1;}
+.hFeatTitle{font-weight:700;font-size:14px;color:var(--dark);margin-bottom:2px;}
+.hFeatDesc{font-size:12px;color:#64748b;}
+.hFeatArrow{color:#94a3b8;font-size:16px;transition:0.2s;}
+.hFeat:hover .hFeatArrow{color:var(--blue);transform:translateX(3px);}
+
+.heroScroll{
+  text-align:center;margin-top:48px;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  color:#94a3b8;font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  animation:fadeUp 0.8s 0.5s both;
+}
+.scrollLine{
+  width:1px;height:44px;
+  background:linear-gradient(to bottom,rgba(79,140,255,0.5),transparent);
+  animation:scrollPulse 1.6s ease-in-out infinite;
+}
+@keyframes scrollPulse{0%,100%{transform:scaleY(1);opacity:0.5;}50%{transform:scaleY(1.3);opacity:1;}}
+
+/* ── TICKER ── */
+.ticker{background:var(--dark);padding:13px 0;overflow:hidden;}
+.tickerInner{
+  display:flex;gap:56px;white-space:nowrap;
+  animation:tickerMove 28s linear infinite;
+}
+.ticker:hover .tickerInner{animation-play-state:paused;}
+@keyframes tickerMove{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+.tickerItem{
+  font-size:13px;color:rgba(255,255,255,0.65);font-weight:500;
+  display:inline-flex;align-items:center;gap:8px;
+}
+.tickerDot{width:5px;height:5px;border-radius:50%;background:var(--blue);flex-shrink:0;}
+
+/* ── STATS BAND ── */
+.statsBand{background:var(--dark);padding:56px 24px;}
+.statsGrid{
+  max-width:1200px;margin:auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;
+}
+.statItem{
+  padding:28px 20px;text-align:center;
+  border-right:1px solid rgba(255,255,255,0.05);
+  transition:0.3s;
+}
+.statItem:last-child{border:none;}
+.statItem:hover{background:rgba(79,140,255,0.06);}
+.statNum{
+  font-family:'Syne',sans-serif;font-size:2.8rem;font-weight:800;
+  background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  display:block;
+}
+.statLbl{font-size:12px;color:rgba(255,255,255,0.45);margin-top:6px;letter-spacing:1px;}
+
+/* ── SECTION BASE ── */
+.section{padding:96px 24px;position:relative;}
+.sectionLight{background:var(--offwhite);transition:background .5s var(--ease-smooth);}
+.sectionWhite{background:var(--white);transition:background .5s var(--ease-smooth);}
+.sectionDark{background:var(--dark);}
+
+.sectionHead{text-align:center;margin-bottom:52px;}
+.sectionLabel{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(79,140,255,0.08);border:1px solid rgba(79,140,255,0.18);
+  padding:6px 16px;border-radius:50px;font-size:11px;
+  color:var(--blue);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  margin-bottom:14px;
+}
+.sectionDark .sectionLabel{background:rgba(79,140,255,0.12);border-color:rgba(79,140,255,0.25);}
+.sectionTitle{
+  font-family:'Syne',sans-serif;font-size:2.8rem;font-weight:800;
+  background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  letter-spacing:-1px;line-height:1.1;
+}
+.sectionSub{font-size:0.95rem;color:#64748b;margin-top:12px;line-height:1.65;}
+.sectionDark .sectionSub{color:rgba(255,255,255,0.45);}
+
+/* ── SEARCH ── */
+.searchWrap{max-width:640px;margin:0 auto 52px;position:relative;}
+.searchInput{
+  width:100%;padding:16px 22px 16px 54px;
+  border-radius:18px;border:2px solid rgba(79,140,255,0.14);
+  background:white;color:var(--dark);font-size:15px;font-family:'Inter',sans-serif;
+  outline:none;transition:0.3s;
+  box-shadow:0 4px 18px rgba(79,140,255,0.07);
+}
+.searchInput:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(79,140,255,0.09);}
+.searchIco{position:absolute;left:18px;top:50%;transform:translateY(-50%);font-size:20px;pointer-events:none;}
+.searchResults{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;
+  background:white;border:1px solid rgba(79,140,255,0.14);
+  border-radius:14px;box-shadow:0 18px 50px rgba(79,140,255,0.13);
+  overflow:hidden;display:none;z-index:100;max-height:260px;overflow-y:auto;
+}
+.searchResults.show{display:block;}
+.searchResultItem{
+  padding:13px 18px;cursor:pointer;transition:0.2s;
+  border-bottom:1px solid #f1f5f9;font-size:13px;display:flex;gap:12px;align-items:center;
+}
+.searchResultItem:hover{background:#f8faff;}
+.searchResultItem:last-child{border:none;}
+
+/* ── TABS ── */
+.tabRow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:38px;}
+.tab{
+  padding:9px 20px;border:2px solid rgba(79,140,255,0.15);
+  border-radius:50px;background:white;color:#64748b;
+  cursor:pointer;font-weight:600;font-size:13px;transition:0.22s;
+  font-family:'Inter',sans-serif;
+}
+.tab:hover{border-color:var(--blue);color:var(--blue);}
+.tab.active{background:var(--gradient);color:white;border-color:transparent;box-shadow:0 4px 14px rgba(79,140,255,0.3);}
+.sectionDark .tab{background:rgba(255,255,255,0.06);color:rgba(255,255,255,0.5);border-color:rgba(255,255,255,0.07);}
+.sectionDark .tab:hover{border-color:var(--blue);color:var(--blue);}
+.sectionDark .tab.active{background:var(--gradient);color:white;border-color:transparent;}
+
+/* ── HORIZONTAL SCROLL ── */
+.hScrollRow{
+  display:flex;gap:22px;overflow-x:auto;
+  padding-bottom:18px;scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+  scroll-behavior:smooth;
+}
+.hScrollRow::-webkit-scrollbar{display:none;}
+.scrollArrows{display:flex;gap:10px;justify-content:flex-end;margin-bottom:18px;align-items:center;}
+.arrowBtn{
+  width:36px;height:36px;border-radius:50%;
+  border:1.5px solid rgba(79,140,255,0.25);background:transparent;
+  color:var(--blue);cursor:pointer;font-size:15px;
+  display:flex;align-items:center;justify-content:center;transition:0.2s;
+}
+.arrowBtn:hover{background:var(--blue);color:white;border-color:var(--blue);}
+.sectionDark .arrowBtn{border-color:rgba(255,255,255,0.14);color:rgba(255,255,255,0.55);}
+.sectionDark .arrowBtn:hover{background:var(--blue);border-color:var(--blue);color:white;}
+
+/* ── BLOG CARD ── */
+.blogCard{
+  min-width:330px;max-width:330px;
+  background:white;border:1px solid rgba(79,140,255,0.09);
+  border-radius:22px;overflow:hidden;transition:0.35s;
+  scroll-snap-align:start;cursor:pointer;
+  box-shadow:0 4px 18px rgba(79,140,255,0.06);flex-shrink:0;
+  animation:cardPop .5s var(--ease-smooth) both;
+}
+@keyframes cardPop{from{opacity:0;transform:translateY(18px) scale(.97);}to{opacity:1;transform:translateY(0) scale(1);}}
+.blogCard:hover{box-shadow:0 18px 46px rgba(79,140,255,0.17);border-color:rgba(79,140,255,0.28);}
+.blogThumb{
+  width:100%;height:180px;overflow:hidden;position:relative;
+  background:linear-gradient(135deg,#4f8cff22,#7c4dff22);
+  display:flex;align-items:center;justify-content:center;font-size:62px;
+}
+.blogThumb img{width:100%;height:100%;object-fit:cover;transition:0.5s;}
+.blogCard:hover .blogThumb img{transform:scale(1.06);}
+.blogThumbOverlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.35),transparent);}
+.likeBtn{
+  position:absolute;top:12px;right:12px;
+  background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);
+  border:none;border-radius:50%;width:34px;height:34px;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;font-size:15px;transition:0.2s;
+  box-shadow:0 2px 8px rgba(0,0,0,0.12);
+}
+.likeBtn.liked{background:rgba(255,107,107,0.9);}
+/* NEW: bookmark button */
+.bookmarkBtn{
+  position:absolute;top:12px;left:12px;
+  background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);
+  border:none;border-radius:50%;width:34px;height:34px;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;font-size:14px;transition:0.2s;
+  box-shadow:0 2px 8px rgba(0,0,0,0.12);
+}
+.bookmarkBtn:hover{transform:scale(1.18) rotate(6deg);}
+.bookmarkBtn.saved{background:rgba(245,197,66,0.92);}
+.blogBody{padding:20px;}
+.blogMeta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}
+.catBadge{background:rgba(79,140,255,0.1);color:var(--blue);padding:3px 11px;border-radius:7px;font-size:10px;font-weight:700;letter-spacing:0.5px;}
+.readTime{font-size:11px;color:#94a3b8;}
+.blogTitle{font-family:'Syne',sans-serif;font-size:1.13rem;font-weight:700;color:var(--dark);line-height:1.4;margin-bottom:7px;}
+.blogDesc{font-size:12px;color:#64748b;line-height:1.6;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.blogFooter{display:flex;align-items:center;justify-content:space-between;}
+.blogAuthor{display:flex;align-items:center;gap:7px;font-size:11px;color:#64748b;}
+.authorAvatar{width:24px;height:24px;border-radius:50%;background:var(--gradient);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;}
+.blogLikes{font-size:11px;color:#94a3b8;display:flex;align-items:center;gap:4px;}
+
+/* ── NEWS CARD ── */
+.newsCard{
+  min-width:310px;max-width:310px;
+  background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+  border-radius:20px;overflow:hidden;transition:0.35s;
+  scroll-snap-align:start;cursor:pointer;flex-shrink:0;
+  backdrop-filter:blur(10px);
+  animation:cardPop .5s var(--ease-smooth) both;
+}
+.newsCard:hover{transform:translateY(-6px);border-color:rgba(79,140,255,0.4);box-shadow:0 16px 38px rgba(0,0,0,0.4);}
+.newsThumb{
+  width:100%;height:165px;overflow:hidden;
+  background:linear-gradient(135deg,#4f8cff33,#7c4dff33);
+  display:flex;align-items:center;justify-content:center;font-size:46px;
+}
+.newsThumb img{width:100%;height:100%;object-fit:cover;transition:0.5s;opacity:0;}
+.newsThumb img.loaded{opacity:1;transition:opacity .6s var(--ease-smooth), transform .5s;}
+.newsCard:hover .newsThumb img{transform:scale(1.06);}
+.newsBody{padding:16px;}
+.newsSource{font-size:10px;font-weight:700;color:var(--blue);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:7px;display:flex;align-items:center;gap:5px;}
+.newsTitle{font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:white;line-height:1.4;margin-bottom:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.newsDesc{font-size:11px;color:rgba(255,255,255,0.45);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:10px;}
+.newsDate{font-size:10px;color:rgba(255,255,255,0.28);}
+
+/* ── DAILY POLL ── */
+.pollWrap{
+  max-width:700px;margin:0 auto;
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:28px;padding:40px;
+  backdrop-filter:blur(12px);
+  position:relative;overflow:hidden;
+}
+.pollQ{
+  font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;
+  color:white;margin-bottom:28px;text-align:center;line-height:1.3;
+}
+.pollOptions{display:flex;flex-direction:column;gap:12px;}
+.pollOption{
+  background:rgba(255,255,255,0.08);border:2px solid rgba(255,255,255,0.1);
+  border-radius:14px;padding:16px 20px;cursor:pointer;transition:0.25s;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  font-size:14px;color:rgba(255,255,255,0.85);font-weight:500;
+}
+.pollOption:hover{background:rgba(79,140,255,0.15);border-color:rgba(79,140,255,0.4);color:white;transform:translateX(4px);}
+.pollOption.chosen{background:var(--gradient);border-color:transparent;color:white;}
+.pollOption.result{cursor:default;}
+.pollOption.result:hover{transform:none;}
+.pollBarWrap{flex:1;height:8px;background:rgba(255,255,255,0.1);border-radius:4px;overflow:hidden;}
+.pollBarFill{height:100%;background:var(--gradient);border-radius:4px;width:0%;transition:width 1s var(--ease-smooth);}
+.pollPct{font-size:12px;font-weight:700;color:var(--blue);min-width:36px;text-align:right;}
+.pollMeta{text-align:center;margin-top:20px;font-size:13px;color:rgba(255,255,255,0.4);}
+.pollAlready{text-align:center;color:rgba(255,255,255,0.4);font-size:13px;margin-top:20px;}
+
+/* confetti */
+.confetti{
+  position:absolute;width:8px;height:8px;border-radius:2px;
+  top:-12px;opacity:0.9;pointer-events:none;
+  animation:confettiFall 1.6s var(--ease-smooth) forwards;
+}
+@keyframes confettiFall{
+  to{transform:translateY(420px) rotate(540deg);opacity:0;}
+}
+
+/* ── FEATURE CARDS ── */
+.featureRow{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.featureCard{
+  border-radius:26px;padding:38px;position:relative;overflow:hidden;
+  cursor:pointer;transition:0.4s;text-decoration:none;display:block;
+}
+.featureCard:hover{box-shadow:0 24px 60px rgba(79,140,255,0.25);}
+.featureCardGrad{background:linear-gradient(135deg,#4f8cff,#7c4dff);color:white;}
+.featureCardLight{background:white;border:1px solid rgba(79,140,255,0.13);color:var(--dark);}
+.featureCardDark{background:var(--dark);color:white;}
+.featureCardWarm{background:linear-gradient(135deg,#fff4e6,#ffe8cc);border:1px solid rgba(245,197,66,0.2);color:var(--dark);}
+.featureIcon{font-size:2.8rem;margin-bottom:16px;}
+.featureTitle{font-family:'Syne',sans-serif;font-size:1.55rem;font-weight:800;line-height:1.2;margin-bottom:10px;}
+.featureDesc{font-size:13px;opacity:0.72;line-height:1.7;}
+.featureArrow{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-weight:700;font-size:13px;border-bottom:2px solid currentColor;padding-bottom:2px;}
+
+/* ── MODAL ── */
+.modal{
+  position:fixed;inset:0;background:rgba(0,0,0,0.55);backdrop-filter:blur(8px);
+  display:none;justify-content:center;align-items:center;z-index:2000;padding:24px;overflow-y:auto;
+  opacity:0;transition:opacity .3s var(--ease-smooth);
+}
+.modal.show{display:flex;opacity:1;}
+.modalBox{
+  background:white;border-radius:26px;padding:38px;
+  max-width:540px;width:100%;animation:popIn 0.35s var(--ease-snap);max-height:90vh;overflow-y:auto;
+}
+@keyframes popIn{from{opacity:0;transform:scale(0.9) translateY(20px);}to{opacity:1;transform:scale(1) translateY(0);}}
+.modalHead{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:18px;}
+.modalTitle{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--dark);}
+.modalClose{background:rgba(79,140,255,0.08);border:none;cursor:pointer;width:34px;height:34px;border-radius:50%;font-size:17px;transition:0.2s;display:flex;align-items:center;justify-content:center;}
+.modalClose:hover{background:rgba(255,107,107,0.15);transform:rotate(90deg);}
+.modalText{color:#64748b;line-height:1.8;font-size:14px;margin-bottom:14px;}
+.modalBtn{width:100%;padding:13px;background:var(--gradient);color:white;border:none;border-radius:13px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif;transition:0.3s;}
+.modalBtn:hover{box-shadow:0 8px 22px rgba(79,140,255,0.33);}
+
+/* ── NEWSLETTER ── */
+.nlForm{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap;}
+.nlInput{flex:1;min-width:200px;padding:13px 18px;border-radius:13px;border:2px solid rgba(255,255,255,0.13);background:rgba(255,255,255,0.07);color:white;font-family:'Inter',sans-serif;font-size:14px;}
+.nlInput:focus{outline:none;border-color:var(--blue);}
+.nlInput::placeholder{color:rgba(255,255,255,0.3);}
+.nlBtn{padding:13px 26px;background:var(--gradient);color:white;border:none;border-radius:13px;font-weight:700;cursor:pointer;transition:0.3s;font-family:'Inter',sans-serif;white-space:nowrap;}
+.nlBtn:hover{box-shadow:0 8px 22px rgba(79,140,255,0.38);}
+
+/* ── TOAST ── */
+.toastStack{position:fixed;bottom:22px;right:22px;z-index:9999;display:flex;flex-direction:column;gap:8px;}
+.toast{
+  background:white;border:1px solid rgba(79,140,255,0.14);border-radius:13px;
+  padding:13px 18px;box-shadow:0 8px 28px rgba(79,140,255,0.14);
+  font-size:13px;color:var(--dark);font-weight:500;
+  display:flex;align-items:center;gap:10px;animation:toastIn 0.35s var(--ease-snap);max-width:300px;
+}
+.toast.out{animation:toastOut .3s var(--ease-smooth) forwards;}
+@keyframes toastIn{from{opacity:0;transform:translateX(28px) scale(.95);}to{opacity:1;transform:translateX(0) scale(1);}}
+@keyframes toastOut{to{opacity:0;transform:translateX(28px) scale(.95);}}
+
+/* ── PROGRESS ── */
+#readProgress{position:fixed;top:0;left:0;height:3px;z-index:9998;background:var(--gradient);width:0%;transition:width 0.12s var(--ease-smooth);}
+
+/* ── BACK TOP ── */
+#backTop{
+  position:fixed;bottom:22px;left:22px;z-index:9990;
+  width:42px;height:42px;border-radius:50%;background:var(--gradient);
+  color:white;border:none;cursor:pointer;font-size:18px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 22px rgba(79,140,255,0.35);transition:0.3s;
+  opacity:0;transform:translateY(16px) scale(.8);
+}
+#backTop.show{opacity:1;transform:translateY(0) scale(1);}
+
+/* ── LOADER / SKELETON ── */
+.loader{width:42px;height:42px;border-radius:50%;border:3px solid rgba(79,140,255,0.1);border-top-color:var(--blue);animation:spin 0.8s linear infinite;margin:38px auto;}
+@keyframes spin{100%{transform:rotate(360deg);}}
+
+.skeleton{
+  min-width:330px;max-width:330px;border-radius:22px;overflow:hidden;flex-shrink:0;
+  background:rgba(127,140,180,0.08);
+}
+body.dark .skeleton, .sectionDark .skeleton{background:rgba(255,255,255,0.05);}
+.skeleton .sk-thumb{height:180px;}
+.skeleton .sk-body{padding:20px;display:flex;flex-direction:column;gap:10px;}
+.sk-line{height:12px;border-radius:6px;}
+.sk-thumb,.sk-line{
+  background:linear-gradient(90deg, rgba(127,140,180,0.12) 25%, rgba(127,140,180,0.22) 37%, rgba(127,140,180,0.12) 63%);
+  background-size:400% 100%;
+  animation:shimmer 1.4s ease infinite;
+}
+@keyframes shimmer{0%{background-position:100% 0;}100%{background-position:0 0;}}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s var(--ease-smooth),transform 0.7s var(--ease-smooth);}
+.reveal.in{opacity:1;transform:none;}
+
+/* ── FOOTER ── */
+footer{background:var(--dark);border-top:1px solid rgba(255,255,255,0.05);padding:56px 24px 36px;color:rgba(255,255,255,0.4);}
+.footerGrid{max-width:1200px;margin:0 auto 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:36px;}
+.footerBrand .navLogo{display:block;font-size:1.5rem;margin-bottom:10px;}
+.footerBrand p{font-size:13px;line-height:1.7;color:rgba(255,255,255,0.38);}
+.footerCol h4{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.55);margin-bottom:14px;}
+.footerCol a{display:block;font-size:13px;color:rgba(255,255,255,0.38);text-decoration:none;margin-bottom:9px;transition:0.2s;cursor:pointer;}
+.footerCol a:hover{color:white;transform:translateX(3px);}
+.footerBottom{max-width:1200px;margin:auto;border-top:1px solid rgba(255,255,255,0.05);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:11px;}
+
+/* ── NEW: COMMAND PALETTE ── */
+#cmdkPalette{
+  position:fixed;inset:0;background:rgba(5,8,22,0.55);backdrop-filter:blur(6px);
+  z-index:5000;display:none;align-items:flex-start;justify-content:center;padding:90px 20px;
+  opacity:0;transition:opacity .25s var(--ease-smooth);
+}
+#cmdkPalette.show{display:flex;opacity:1;}
+.cmdkBox{
+  background:white;border-radius:18px;width:100%;max-width:560px;
+  box-shadow:0 30px 80px rgba(0,0,0,0.35);overflow:hidden;
+  animation:popIn .3s var(--ease-snap);
+}
+#cmdkInput{
+  width:100%;border:none;outline:none;padding:18px 20px;font-size:16px;
+  font-family:'Inter',sans-serif;border-bottom:1px solid rgba(79,140,255,0.1);background:#f7f9ff;color:var(--dark);
+}
+.cmdkResults{max-height:340px;overflow-y:auto;}
+.cmdkResult{
+  padding:13px 20px;display:flex;align-items:center;gap:12px;cursor:pointer;font-size:13px;
+  transition:background .15s;
+}
+.cmdkResult:hover,.cmdkResult.active{background:#f1f5ff;}
+.cmdkResultIcon{font-size:18px;width:28px;text-align:center;}
+.cmdkEmpty{padding:30px;text-align:center;color:#94a3b8;font-size:13px;}
+
+/* ── NEW: Reading list drawer ── */
+#readingDrawer{
+  position:fixed;top:0;right:-380px;width:340px;height:100vh;z-index:4000;
+  background:white;box-shadow:-10px 0 40px rgba(0,0,0,0.18);
+  transition:right .45s var(--ease-smooth);padding:28px 22px;overflow-y:auto;
+}
+#readingDrawer.show{right:0;}
+body.dark #readingDrawer{background:#101830;color:#e8edff;}
+.readingDrawerHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;}
+.readingDrawerHead h3{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.readItem{
+  display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:12px;
+  background:rgba(79,140,255,0.05);margin-bottom:10px;cursor:pointer;transition:.2s;
+}
+.readItem:hover{background:rgba(79,140,255,0.1);transform:translateX(3px);}
+.readItem .catEmoji{font-size:20px;}
+.readItem .readItemTitle{font-size:13px;font-weight:600;line-height:1.4;}
+.readItem .removeRead{margin-left:auto;border:none;background:none;cursor:pointer;color:#94a3b8;font-size:14px;}
+#drawerOverlay{position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:3999;display:none;}
+#drawerOverlay.show{display:block;}
+
+/* ── NEW: scroll-spy mini progress dots ── */
+#sectionDots{
+  position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:850;
+  display:flex;flex-direction:column;gap:10px;
+}
+.sdot{width:9px;height:9px;border-radius:50%;background:rgba(79,140,255,0.25);cursor:pointer;transition:.3s var(--ease-smooth);}
+.sdot.active{background:var(--gradient);transform:scale(1.4);}
+@media(max-width:900px){#sectionDots{display:none;}}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .heroTitle{font-size:4rem;}
+  .featureRow{grid-template-columns:1fr;}
+  .glassCard{grid-template-columns:1fr;}
+  .cardRight{border-left:none;border-top:1.5px solid rgba(255,255,255,0.7);}
+}
+@media(max-width:768px){
+  .heroTitle{font-size:3rem;}
+  .cardLeft{padding:44px 32px 32px;}
+  .navLinks{display:none;}
+  .navMobileMenu{display:flex;}
+  .sectionTitle{font-size:2.2rem;}
+  .blogCard,.newsCard{min-width:275px;max-width:275px;}
+  .skeleton{min-width:275px;max-width:275px;}
+  #readingDrawer{width:88vw;}
+  .cmdkBtn .kbdHint{display:none;}
+}
+@media(max-width:480px){
+  .heroTitle{font-size:2.3rem;}
+  .cardLeft{padding:36px 24px 28px;}
+  .sectionTitle{font-size:1.75rem;}
+  .pollWrap{padding:28px 20px;}
+}
+
+/* ── DARK MODE: fix dark/black text elements ── */
+body.dark .heroDesc,
+body.dark .hFeatDesc,
+body.dark .blogDesc,
+body.dark .featureDesc,
+body.dark .miniStatLbl,
+body.dark .newsDesc,
+body.dark .statLbl,
+body.dark .blogAuthor,
+body.dark .readTime,
+body.dark .newsDate,
+body.dark .pollMeta,
+body.dark .footerBrand p,
+body.dark .footerCol a,
+body.dark .footerBottom span,
+body.dark .modalText,
+body.dark .navLink {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+body.dark .blogTitle,
+body.dark .hFeatTitle,
+body.dark .miniStatNum,
+body.dark .newsTitle,
+body.dark .statNum,
+body.dark .heroTitle,
+body.dark .heroBy,
+body.dark .modalTitle,
+body.dark .featureTitle,
+body.dark .pollQ,
+body.dark .readingDrawerHead h3,
+body.dark .sectionTitle {
+  color: #e8edff;
+}
+
+body.dark .catBadge {
+  background: rgba(79, 140, 255, 0.2);
+  color: #7aaaff;
+}
+
+body.dark .blogLikes,
+body.dark .pollPct {
+  color: #94a3b8;
+}
+
+body.dark .nlInput {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+body.dark .footerCol h4 {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+body.dark .footerCol a:hover {
+  color: #ffffff;
+}
+
+body.dark .searchResultItem {
+  background: #101830;
+  color: #e8edff;
+  border-color: rgba(79, 140, 255, 0.1);
+}
+
+body.dark .searchResultItem:hover {
+  background: #1a2540;
+}
+
+body.dark .featureCardLight .featureTitle {
+  color: #e8edff;
+}
+
+body.dark .featureCardLight .featureDesc {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+body.dark .featureCardLight .featureArrow {
+  color: #7aaaff;
+}
+
+/* ── DARK MODE: navbar dark styling ── */
+body.dark nav {
+  background: rgba(10, 14, 31, 0.92);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+body.dark nav.scrolled {
+  background: rgba(5, 8, 22, 0.95);
+  border-color: rgba(79, 140, 255, 0.15);
+}
+
+body.dark .navLink {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+body.dark .navLink:hover {
+  background: rgba(79, 140, 255, 0.12);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark nav.scrolled .navLink {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+body.dark nav.scrolled .navLink:hover {
+  background: rgba(79, 140, 255, 0.15);
+  color: #ffffff;
+}
+
+body.dark .navCta {
+  background: var(--gradient);
+  color: white;
+  box-shadow: 0 4px 14px rgba(79, 140, 255, 0.4);
+}
+
+body.dark .navCta:hover {
+  box-shadow: 0 8px 22px rgba(79, 140, 255, 0.5);
+}
+
+body.dark .navMobileMenu {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+body.dark .themeToggle,
+body.dark .cmdkBtn {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+body.dark .themeToggle:hover,
+body.dark .cmdkBtn:hover {
+  background: var(--gradient);
+  color: white;
+  border-color: transparent;
+}
+
+body.dark #hh {
+  background: rgba(79, 140, 255, 0.9);
+  border-color: rgba(79, 140, 255, 0.3);
+  color: #ffffff;
+}
+</style>
+</head>
+<body>
+
+<div id="readProgress"></div>
+<div class="heroBg"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="navLogo" href="index.html">🐉 DracoVerse</a>
+  <div class="navLinks">
+    <a class="navLink" href="blogs.html" target="_blank">Blogs</a>
+    <a class="navLink" href="news.html" target="_blank">News</a>
+    <a class="navLink" href="community.html" target="_blank">Community</a>
+    <a class="navLink" onclick="scrollSec('pollAnchor')">Daily Poll</a>
+    <a href="policy.html" id="hh" target="_blank" class="navLink">Privacy & Policy</a>
+  </div>
+  <div class="navTools">
+    <button class="cmdkBtn" onclick="openCmdk()" title="Search everything (Ctrl+K)">🔎 Search <span class="kbdHint">Ctrl K</span></button>
+    <button class="themeToggle" onclick="toggleReadingDrawer()" title="Reading list">🔖</button>
+    <button class="themeToggle" id="themeBtn" onclick="toggleTheme()" title="Toggle dark mode">🌙</button>
+    <button class="navMobileMenu" onclick="openModal('mobileNav')">☰</button>
+  </div>
+</nav>
+<style>
+  #hh{
+    background:rgb(68, 68, 255);border:1px solid rgba(0, 11, 167, 0.12);
+    color:rgb(246, 245, 245);
+  }
+</style>
+
+<!-- Section scroll-spy dots -->
+<div id="sectionDots">
+  <div class="sdot" data-target="blogsAnchor" title="Blogs"></div>
+  <div class="sdot" data-target="pollAnchor" title="Poll"></div>
+  <div class="sdot" data-target="newsAnchor" title="News"></div>
+</div>
+
+<!-- HERO -->
+ <br>
+<section class="hero">
+  <div class="heroInner">
+    <div class="blobWrap">
+      <div class="blob" style="width:320px;height:320px;background:rgba(79,140,255,0.25);top:5%;left:10%;animation-duration:7s;"></div>
+      <div class="blob" style="width:260px;height:260px;background:rgba(124,77,255,0.2);bottom:10%;right:12%;animation-duration:9s;animation-delay:-3s;"></div>
+      <div class="blob" style="width:180px;height:180px;background:rgba(245,197,66,0.12);top:55%;left:45%;animation-duration:6s;animation-delay:-1s;"></div>
+    </div>
+
+    <div class="glassCard">
+      <!-- LEFT -->
+      <div class="cardLeft">
+        <div class="heroBadge">
+          <span class="liveDot"></span>
+          Live · DracoVerse
+        </div>
+        <h1 class="heroTitle">DracoVerse</h1>
+        <span class="heroBy">~ by Abhinav</span>
+        <p class="heroDesc">
+          Your gateway to curated <strong>blogs</strong>, live <strong>news</strong>, and a growing <strong>community</strong> of thinkers — all in one stunning verse.
+        </p>
+        <div class="heroCtas">
+          <a class="btn btnPrimary" href="blogs.html" target="_blank">📚 Explore Blogs</a>
+          <a class="btn btnOutline" href="news.html" target="_blank">📰 Read News</a>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="cardRight">
+        <div class="miniStatRow">
+          <div class="miniStat"><span class="miniStatNum" id="msBlog">0</span><div class="miniStatLbl">Blog Posts</div></div>
+          <div class="miniStat"><span class="miniStatNum" id="msNews">0+</span><div class="miniStatLbl">News Today</div></div>
+          <div class="miniStat"><span class="miniStatNum">2.1K</span><div class="miniStatLbl">Members</div></div>
+          <div class="miniStat"><span class="miniStatNum">24/7</span><div class="miniStatLbl">Live Feed</div></div>
+        </div>
+        <div class="heroFeatures" style="display:flex;flex-direction:column;gap:12px;">
+          <a class="hFeat" href="blogs.html" target="_blank">
+            <div class="hFeatIcon">📚</div>
+            <div class="hFeatText">
+              <div class="hFeatTitle">DracoBlog Pro</div>
+              <div class="hFeatDesc">Write, like and discover blogs</div>
+            </div>
+            <span class="hFeatArrow">→</span>
+          </a>
+          <a class="hFeat" href="news.html" target="_blank">
+            <div class="hFeatIcon">📰</div>
+            <div class="hFeatText">
+              <div class="hFeatTitle">DracoDaily News</div>
+              <div class="hFeatDesc">Real-time global news feed</div>
+            </div>
+            <span class="hFeatArrow">→</span>
+          </a>
+          <a class="hFeat" href="community.html" target="_blank">
+            <div class="hFeatIcon">💬</div>
+            <div class="hFeatText">
+              <div class="hFeatTitle">DracoCommunity</div>
+              <div class="hFeatDesc">Chat, polls and discussion</div>
+            </div>
+            <span class="hFeatArrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="heroScroll">
+      <span>Scroll</span>
+      <div class="scrollLine"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="tickerInner">
+    <span class="tickerItem"><span class="tickerDot"></span>AI is reshaping everything</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Web3 on the rise</span>
+    <span class="tickerItem"><span class="tickerDot"></span>New posts every day</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Join the DracoCommunity</span>
+    <span class="tickerItem"><span class="tickerDot"></span>DracoVerse by Abhinav</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Stay curious, stay ahead</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Machine Learning breakthroughs 2024</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Real-time news. Real opinions.</span>
+    <span class="tickerItem"><span class="tickerDot"></span>AI is reshaping everything</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Web3 on the rise</span>
+    <span class="tickerItem"><span class="tickerDot"></span>New posts every day</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Join the DracoCommunity</span>
+    <span class="tickerItem"><span class="tickerDot"></span>DracoVerse by Abhinav</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Stay curious, stay ahead</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Machine Learning breakthroughs 2024</span>
+    <span class="tickerItem"><span class="tickerDot"></span>Real-time news. Real opinions.</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="statsBand">
+  <div class="statsGrid">
+    <div class="statItem reveal"><span class="statNum" id="statBlogsN">0</span><div class="statLbl">Blog Posts</div></div>
+    <div class="statItem reveal"><span class="statNum" id="statNewsN">10K+</span><div class="statLbl">News Articles</div></div>
+    <div class="statItem reveal"><span class="statNum">2.1K+</span><div class="statLbl">Community Members</div></div>
+    <div class="statItem reveal"><span class="statNum">98%</span><div class="statLbl">Reader Satisfaction</div></div>
+    <div class="statItem reveal"><span class="statNum">24/7</span><div class="statLbl">Live Updates</div></div>
+  </div>
+</div>
+
+<!-- BLOGS -->
+<section class="section sectionWhite" id="blogsAnchor">
+  <div style="max-width:1200px;margin:auto;">
+    <div class="sectionHead reveal">
+      <div class="sectionLabel">📚 Community Picks</div>
+      <h2 class="sectionTitle">Most Liked Blogs</h2>
+      <p class="sectionSub">The posts your community can't stop reading</p>
+    </div>
+    <div class="searchWrap reveal">
+      <span class="searchIco">🔍</span>
+      <input class="searchInput" id="blogSearch" placeholder="Search by title, author, topic…" autocomplete="off"/>
+      <div class="searchResults" id="blogSearchResults"></div>
+    </div>
+    <div class="tabRow reveal" id="blogTabs">
+      <button class="tab active" data-cat="">All</button>
+      <button class="tab" data-cat="Technology">Technology</button>
+      <button class="tab" data-cat="Business">Business</button>
+      <button class="tab" data-cat="Science">Science</button>
+      <button class="tab" data-cat="Startup">Startup</button>
+      <button class="tab" data-cat="General">General</button>
+    </div>
+    <div class="scrollArrows reveal">
+      <button class="arrowBtn" onclick="scrollRow('blogRow',-1)">←</button>
+      <button class="arrowBtn" onclick="scrollRow('blogRow',1)">→</button>
+    </div>
+    <div class="hScrollRow reveal" id="blogRow">
+      <div class="skeleton"><div class="sk-thumb"></div><div class="sk-body"><div class="sk-line" style="width:60%"></div><div class="sk-line" style="width:90%"></div><div class="sk-line" style="width:75%"></div></div></div>
+      <div class="skeleton"><div class="sk-thumb"></div><div class="sk-body"><div class="sk-line" style="width:50%"></div><div class="sk-line" style="width:85%"></div><div class="sk-line" style="width:65%"></div></div></div>
+      <div class="skeleton"><div class="sk-thumb"></div><div class="sk-body"><div class="sk-line" style="width:70%"></div><div class="sk-line" style="width:95%"></div><div class="sk-line" style="width:55%"></div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:32px;" class="reveal">
+      <a class="btn btnPrimary" href="blogs.html" target="_blank">View All Blogs →</a>
+    </div>
+  </div>
+</section>
+
+<!-- DAILY POLL -->
+<section class="section sectionDark" id="pollAnchor">
+  <div style="max-width:1200px;margin:auto;">
+    <div class="sectionHead reveal">
+      <div class="sectionLabel">🗳️ Daily Poll</div>
+      <h2 class="sectionTitle">Your Opinion Matters</h2>
+      <p class="sectionSub">One question a day. Cast your vote and see what the community thinks.</p>
+    </div>
+    <div class="pollWrap reveal" id="pollWrap">
+      <div class="pollQ" id="pollQ">Loading today's poll…</div>
+      <div class="pollOptions" id="pollOptions"></div>
+      <div class="pollMeta" id="pollMeta"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE CARDS -->
+<section class="section sectionLight">
+  <div style="max-width:1200px;margin:auto;">
+    <div class="sectionHead reveal">
+      <div class="sectionLabel">✨ Explore</div>
+      <h2 class="sectionTitle" style="-webkit-text-fill-color:rgb(1, 187, 229);" >The Verse Has More</h2>
+      <p class="sectionSub">Three worlds. One platform.</p>
+    </div>
+    <div class="featureRow reveal">
+      <a class="featureCard featureCardGrad" href="community.html" target="_blank">
+        <div class="featureIcon">💬</div>
+        <div class="featureTitle">Live Community Chat</div>
+        <div class="featureDesc">Real-time channels, polls, reactions and ideas. A whole community living inside the verse.</div>
+        <div class="featureArrow">Join Now →</div>
+      </a>
+      <a class="featureCard featureCardLight" href="blogs.html" target="_blank">
+        <div class="featureIcon">✍️</div>
+        <div class="featureTitle" style="color:var(--blue);">Publish Your Thoughts</div>
+        <div class="featureDesc" style="color:#64748b;">Write blogs, earn likes, get discovered. Your ideas deserve an audience.</div>
+        <div class="featureArrow" style="color:var(--blue);">Start Writing →</div>
+      </a>
+    </div>
+    <div class="featureRow reveal" style="margin-top:22px;">
+      <a class="featureCard featureCardDark" href="news.html" target="_blank">
+        <div class="featureIcon">📡</div>
+        <div class="featureTitle">Real-Time News</div>
+        <div class="featureDesc">Live news from around the globe. Technology, science, business — all in one dark feed.</div>
+        <div class="featureArrow">Read Now →</div>
+      </a>
+      <div class="featureCard featureCardWarm" onclick="openModal('aboutModal')" style="cursor:pointer;">
+        <div class="featureIcon">🐉</div>
+        <div class="featureTitle" style="color:var(--yellow);">The DracoVerse Story</div>
+        <div class="featureDesc" style="color:#cc9900;">Built by Abhinav — a passion project about creating something useful, beautiful, and alive.</div>
+        <div class="featureArrow" style="color:#b45309;">Our Story →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="section sectionDark" id="newsAnchor">
+  <div style="max-width:1200px;margin:auto;">
+    <div class="sectionHead reveal">
+      <div class="sectionLabel">📰 Live Feed</div>
+      <h2 class="sectionTitle">Latest News</h2>
+      <p class="sectionSub">Real stories. Real-time. From the world's top sources.</p>
+    </div>
+    <div class="tabRow reveal" id="newsTabs">
+      <button class="tab active" data-nendpoint="topstories" data-nfilter="">🔥 Top</button>
+      <button class="tab" data-nendpoint="newstories" data-nfilter="">🆕 New</button>
+      <button class="tab" data-nendpoint="beststories" data-nfilter="">⭐ Best</button>
+      <button class="tab" data-nendpoint="topstories" data-nfilter="ai">🤖 AI</button>
+      <button class="tab" data-nendpoint="topstories" data-nfilter="startup">🚀 Startup</button>
+      <button class="tab" data-nendpoint="askstories" data-nfilter="">❓ Ask HN</button>
+      <button class="tab" data-nendpoint="showstories" data-nfilter="">💡 Show HN</button>
+    </div>
+    <div class="scrollArrows reveal">
+      <button class="arrowBtn" onclick="scrollRow('newsRow',-1)">←</button>
+      <button class="arrowBtn" onclick="scrollRow('newsRow',1)">→</button>
+    </div>
+    <div class="hScrollRow reveal" id="newsRow"><div class="loader" style="border-top-color:#4f8cff;"></div></div>
+    <div style="text-align:center;margin-top:32px;" class="reveal">
+      <a class="btn btnPrimary" href="news.html" target="_blank">Open Full News →</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section sectionDark" style="padding-top:0;">
+  <div style="max-width:580px;margin:auto;text-align:center;" class="reveal">
+    <div class="sectionLabel">📬 Newsletter</div>
+    <h2 class="sectionTitle" style="margin:14px 0 10px;">Never Miss a Beat</h2>
+    <p class="sectionSub">Get the best blogs and news straight to your inbox.</p>
+    <div class="nlForm">
+      <input class="nlInput" id="nlEmail" type="email" placeholder="your@email.com"/>
+      <button class="nlBtn" onclick="subscribeNewsletter()">Subscribe →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER  —  Privacy link now points to policy.html
+     ============================================================ -->
+<footer>
+  <div class="footerGrid">
+    <div class="footerBrand">
+      <a class="navLogo" href="index.html" style="text-decoration:none;">🐉 DracoVerse</a>
+      <p>A passion project by Abhinav. Bringing blogs, news and community together in one beautiful verse.</p>
+    </div>
+    <div class="footerCol">
+      <h4>Explore</h4>
+      <a href="blogs.html" target="_blank">Blogs</a>
+      <a href="news.html" target="_blank">News</a>
+      <a href="community.html" target="_blank">Community</a>
+      <a onclick="scrollSec('pollAnchor')">Daily Poll</a>
+    </div>
+    <div class="footerCol">
+      <h4>DracoVerse</h4>
+      <a onclick="openModal('aboutModal')">About</a>
+      <!-- ✅ CHANGED: now opens policy.html instead of the modal -->
+      <a href="policy.html" target="_blank">🛡️ Privacy Policy</a>
+      <a onclick="openModal('aboutModal')">Terms</a>
+      <a onclick="scrollSec('pollAnchor')">Newsletter</a>
+    </div>
+    <div class="footerCol">
+      <h4>Connect</h4>
+      <a href="community.html" target="_blank">Community Chat</a>
+      <a href="blogs.html" target="_blank">Write a Blog</a>
+      <a href="news.html" target="_blank">Read News</a>
+      <a onclick="openModal('aboutModal')">Contact</a>
+    </div>
+  </div>
+  <div class="footerBottom">
+    <span>© 2024 DracoVerse — by Abhinav 🐉</span>
+    <!-- ✅ ADDED: Privacy Policy link in the bottom bar too -->
+    <a href="policy.html" target="_blank" style="color:rgba(255,255,255,0.4);text-decoration:none;font-size:11px;transition:0.2s;" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,0.4)'">🛡️ Privacy Policy</a>
+    <span>Built with ❤️ and lots of ☕</span>
+  </div>
+</footer>
+
+<!-- TOASTS -->
+<div class="toastStack" id="toastStack"></div>
+<button id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- ABOUT MODAL -->
+<div class="modal" id="aboutModal">
+  <div class="modalBox">
+    <div class="modalHead">
+      <h2 class="modalTitle">🐉 About DracoVerse</h2>
+      <button class="modalClose" onclick="closeModal('aboutModal')">✕</button>
+    </div>
+    <p class="modalText"><strong>DracoVerse</strong> is a passion project by <strong>Abhinav</strong> — a unified platform combining curated blogs, real-time news, daily polls and community chat.</p>
+    <p class="modalText">
+      📚 <a href="blogs.html" target="_blank" style="color:var(--blue);">DracoBlog Pro</a> — Write and discover blogs<br>
+      📰 <a href="news.html" target="_blank" style="color:var(--blue);">DracoDaily</a> — Real-time global news<br>
+      💬 <a href="community.html" target="_blank" style="color:var(--blue);">DracoCommunity</a> — Live chat & polls<br>
+      🗳️ Daily Poll — Community opinions every day
+    </p>
+    <p class="modalText" style="font-size:12px;color:#94a3b8;">Powered by Firebase, Hacker News API, Microlink & passion.</p>
+    <!-- ✅ ADDED: Privacy Policy button inside the About modal -->
+    <a href="policy.html" target="_blank" style="display:block;text-align:center;padding:10px;margin-bottom:10px;background:rgba(79,140,255,0.08);border:1px solid rgba(79,140,255,0.2);border-radius:10px;color:#4f8cff;font-size:13px;font-weight:600;text-decoration:none;transition:0.2s;" onmouseover="this.style.background='rgba(79,140,255,0.15)'" onmouseout="this.style.background='rgba(79,140,255,0.08)'">🛡️ Read our Privacy Policy</a>
+    <button class="modalBtn" onclick="closeModal('aboutModal')">Awesome, let's explore!</button>
+  </div>
+</div>
+
+<!-- BLOG DETAIL MODAL -->
+<div class="modal" id="blogModal">
+  <div class="modalBox">
+    <div class="modalHead">
+      <h2 class="modalTitle" id="blogModalTitle">Blog</h2>
+      <button class="modalClose" onclick="closeModal('blogModal')">✕</button>
+    </div>
+    <div id="blogModalBody"></div>
+    <div style="display:flex;gap:10px;margin-top:20px;">
+      <a id="blogModalLink" class="modalBtn" href="blogs.html" target="_blank" style="text-decoration:none;text-align:center;display:block;">Open in DracoBlog →</a>
+    </div>
+  </div>
+</div>
+
+<!-- MOBILE NAV  ✅ Privacy Policy added here too -->
+<div class="modal" id="mobileNav">
+  <div class="modalBox" style="max-width:300px;">
+    <div class="modalHead">
+      <h2 class="modalTitle">🐉 DracoVerse</h2>
+      <button class="modalClose" onclick="closeModal('mobileNav')">✕</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;">
+      <a class="btn btnPrimary" href="blogs.html" target="_blank" onclick="closeModal('mobileNav')">📚 Blogs</a>
+      <a class="btn btnPrimary" href="news.html" target="_blank" onclick="closeModal('mobileNav')">📰 News</a>
+      <a class="btn btnOutline" href="community.html" target="_blank" onclick="closeModal('mobileNav')">💬 Community</a>
+      <button class="btn btnDark" onclick="closeModal('mobileNav');openModal('aboutModal')">🐉 About</button>
+      <button class="btn btnOutline" onclick="closeModal('mobileNav');toggleReadingDrawer()" style="justify-content:center;">🔖 Reading List</button>
+      <button class="btn btnOutline" onclick="closeModal('mobileNav');toggleTheme()" style="justify-content:center;">🌙 Toggle Dark Mode</button>
+      <!-- ✅ NEW: Privacy Policy in mobile nav -->
+      <a class="btn btnOutline" href="policy.html" target="_blank" onclick="closeModal('mobileNav')" style="justify-content:center;">🛡️ Privacy Policy</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── NEW: COMMAND PALETTE ── -->
+<div id="cmdkPalette" onclick="if(event.target===this)closeCmdk()">
+  <div class="cmdkBox">
+    <input id="cmdkInput" placeholder="Search blogs, news, sections… try 'dark mode' or 'poll'" autocomplete="off"/>
+    <div class="cmdkResults" id="cmdkResults"></div>
+  </div>
+</div>
+
+<!-- ── NEW: READING LIST DRAWER ── -->
+<div id="drawerOverlay" onclick="toggleReadingDrawer()"></div>
+<div id="readingDrawer">
+  <div class="readingDrawerHead">
+    <h3>🔖 Reading List</h3>
+    <button class="modalClose" onclick="toggleReadingDrawer()">✕</button>
+  </div>
+  <div id="readingList"></div>
+</div>
+
+<!-- FIREBASE + BLOGS -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js";
+import { getFirestore, collection, query, orderBy, getDocs, limit } from "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js";
+
+const db = getFirestore(initializeApp({
+  apiKey:"AIzaSyCHkxuxZ-KWzQEoZt-XLXz1XX8ObTENQR4",
+  authDomain:"dracoblog-27113.firebaseapp.com",
+  projectId:"dracoblog-27113",
+  storageBucket:"dracoblog-27113.appspot.com",
+  messagingSenderId:"1086959854616",
+  appId:"1:1086959854616:web:64ac860d7a4a28706bcf6d"
+}));
+
+let allBlogs = [];
+let currentBlogCat = "";
+const catEmoji = {Technology:"🔧",Business:"💼",Science:"🔬",Startup:"🚀",General:"📝",Health:"❤️",Entertainment:"🎬"};
+function san(s){if(typeof s!=="string")return"";return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));}
+function initials(u){return(u||"U").substring(0,2).toUpperCase();}
+function avatarColor(u){const c=["#4f8cff","#7c4dff","#ff6b6b","#f5c542","#51cf66"];let h=0;for(let i=0;i<u.length;i++)h=u.charCodeAt(i)+((h<<5)-h);return c[Math.abs(h)%c.length];}
+function readTime(text){return Math.max(1,Math.ceil((text||"").split(" ").length/200))+" min";}
+
+async function loadBlogs(){
+  try{
+    const snap=await getDocs(query(collection(db,"blogs"),orderBy("createdAt","desc"),limit(20)));
+    allBlogs=[];snap.forEach(d=>allBlogs.push({id:d.id,...d.data()}));
+    allBlogs.sort((a,b)=>(b.likes?.length||0)-(a.likes?.length||0));
+    document.getElementById("statBlogsN").textContent=allBlogs.length;
+    document.getElementById("msBlog").textContent=allBlogs.length;
+    renderBlogs();
+    window.__allBlogs = allBlogs; // expose for cmdk
+  }catch(e){document.getElementById("blogRow").innerHTML='<div style="color:#94a3b8;padding:40px;">Could not load blogs</div>';}
+}
+
+function renderBlogs(filter=""){
+  const row=document.getElementById("blogRow");
+  let list=allBlogs;
+  if(currentBlogCat)list=list.filter(b=>b.category===currentBlogCat);
+  if(filter)list=list.filter(b=>(b.title||"").toLowerCase().includes(filter.toLowerCase())||(b.description||"").toLowerCase().includes(filter.toLowerCase()));
+  if(!list.length){row.innerHTML='<div style="color:#94a3b8;padding:40px;text-align:center;">No blogs found</div>';return;}
+  row.innerHTML=list.map((b,i)=>{
+    const color=avatarColor(b.publisher||"U");
+    const saved = isBookmarked(b.id);
+    return`<div class="blogCard" style="animation-delay:${Math.min(i*0.06,0.4)}s" onclick="openBlogDetail('${san(b.id)}')">
+      <div class="blogThumb">
+        <div style="font-size:62px;">${catEmoji[b.category]||"📝"}</div>
+        <div class="blogThumbOverlay"></div>
+        <button class="bookmarkBtn${saved?' saved':''}" onclick="event.stopPropagation();toggleBookmark('${san(b.id)}','${san((b.title||'').replace(/'/g,"\\'"))}','${catEmoji[b.category]||'📝'}',this)">${saved?'⭐':'☆'}</button>
+        <button class="likeBtn${localStorage.getItem('liked_'+b.id)?' liked':''}" onclick="event.stopPropagation();localLike('${san(b.id)}',this)">${localStorage.getItem('liked_'+b.id)?'❤️':'🤍'}</button>
+      </div>
+      <div class="blogBody">
+        <div class="blogMeta"><span class="catBadge">${san(b.category||"General")}</span><span class="readTime">📖 ${readTime(b.description)}</span></div>
+        <div class="blogTitle">${san(b.title)}</div>
+        <div class="blogDesc">${san(b.description)}</div>
+        <div class="blogFooter">
+          <div class="blogAuthor"><div class="authorAvatar" style="background:${color}">${initials(b.publisher||"U")}</div>${san(b.publisher||"Anonymous")}</div>
+          <div class="blogLikes">❤️ ${(b.likes||[]).length}</div>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+window.openBlogDetail=function(id){
+  const b=allBlogs.find(x=>x.id===id);
+  if(!b)return;
+  document.getElementById("blogModalTitle").textContent=b.title||"Blog";
+  document.getElementById("blogModalBody").innerHTML=`
+    <div style="display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap;">
+      <span style="background:rgba(79,140,255,0.1);color:#4f8cff;padding:4px 12px;border-radius:7px;font-size:11px;font-weight:700;">${san(b.category||"General")}</span>
+      <span style="font-size:12px;color:#94a3b8;">By ${san(b.publisher||"Anonymous")}</span>
+      <span style="font-size:12px;color:#94a3b8;">❤️ ${(b.likes||[]).length} likes · 📖 ${readTime(b.description)}</span>
+    </div>
+    <p style="color:#475569;line-height:1.9;font-size:14px;">${san(b.description)}</p>`;
+  openModal('blogModal');
+};
+
+window.localLike=function(id,btn){
+  const key='liked_'+id;
+  if(localStorage.getItem(key)){localStorage.removeItem(key);btn.innerHTML='🤍';btn.classList.remove('liked');toast('Unliked','💔');}
+  else{localStorage.setItem(key,'1');btn.innerHTML='❤️';btn.classList.add('liked');toast('Liked! ❤️');}
+};
+
+document.getElementById("blogSearch").addEventListener("input",function(){
+  const q=this.value.trim();renderBlogs(q);
+  const res=document.getElementById("blogSearchResults");
+  if(!q){res.classList.remove("show");return;}
+  const hits=allBlogs.filter(b=>(b.title||"").toLowerCase().includes(q.toLowerCase())).slice(0,5);
+  if(!hits.length){res.classList.remove("show");return;}
+  res.innerHTML=hits.map(b=>`<div class="searchResultItem" onclick="openBlogDetail('${san(b.id)}')"><span style="font-size:20px;">${catEmoji[b.category]||"📝"}</span><span>${san(b.title)}</span></div>`).join("");
+  res.classList.add("show");
+});
+document.addEventListener("click",e=>{if(!e.target.closest(".searchWrap"))document.getElementById("blogSearchResults").classList.remove("show");});
+document.getElementById("blogTabs").addEventListener("click",function(e){
+  if(!e.target.classList.contains("tab"))return;
+  this.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));
+  e.target.classList.add("active");currentBlogCat=e.target.dataset.cat||"";
+  renderBlogs(document.getElementById("blogSearch").value.trim());
+});
+
+// ── HACKER NEWS API ─────────────────────────────────
+const HN_BASE = "https://hacker-news.firebaseio.com/v0";
+const HN_IMG_CACHE_KEY = "dv_hn_img_v1";
+let hnImgCache = {};
+try { hnImgCache = JSON.parse(localStorage.getItem(HN_IMG_CACHE_KEY)||"{}"); } catch(e){}
+function saveHnCache(){ try{ localStorage.setItem(HN_IMG_CACHE_KEY, JSON.stringify(hnImgCache)); }catch(e){} }
+
+let currentHnEndpoint = "topstories";
+let currentHnFilter   = "";
+
+function hnDomain(url){
+  if(!url) return "Hacker News";
+  try{ return new URL(url).hostname.replace("www.",""); }catch(e){ return "Hacker News"; }
+}
+
+async function loadHnImage(url, imgEl){
+  if(!url) return;
+  if(hnImgCache[url]){ imgEl.src = hnImgCache[url]; imgEl.classList.add('loaded'); imgEl.style.display="block"; return; }
+  try{
+    const data = await(await fetch(`https://api.microlink.io/?url=${encodeURIComponent(url)}&palette=false&meta=false`)).json();
+    const img = data?.data?.image?.url || data?.data?.logo?.url;
+    if(img){
+      hnImgCache[url] = img;
+      saveHnCache();
+      imgEl.src = img;
+      imgEl.style.display = "block";
+      requestAnimationFrame(()=>imgEl.classList.add('loaded'));
+      imgEl.parentElement.style.display = "block";
+    }
+  }catch(e){}
+}
+
+function buildHnCard(story){
+  const date = story.time ? new Date(story.time*1000).toLocaleDateString("en-IN",{year:"numeric",month:"short",day:"numeric"}) : "";
+  const domain = hnDomain(story.url);
+  const card = document.createElement("div");
+  card.className = "newsCard";
+  if(story.url) card.addEventListener("click",()=>window.open(story.url,"_blank"));
+  card.innerHTML = `
+    <div class="newsThumb" style="display:none;position:relative;">
+      <img style="display:none;width:100%;height:100%;object-fit:cover;" alt=""/>
+    </div>
+    <div class="newsBody" style="padding:18px;">
+      <div class="newsSource" style="display:flex;align-items:center;justify-content:space-between;">
+        <span>🔶 ${san(domain)}</span>
+        <span style="color:rgba(255,255,255,0.35);font-size:10px;">⬆️ ${story.score||0} pts</span>
+      </div>
+      <div class="newsTitle">${san(story.title||"Untitled")}</div>
+      <div class="newsDesc" style="color:rgba(255,255,255,0.4);font-size:11px;margin-top:6px;">
+        ${story.descendants!=null?`💬 ${story.descendants} comments · `:""}${date}
+      </div>
+    </div>`;
+  if(story.url){
+    const thumbEl = card.querySelector(".newsThumb");
+    const imgEl   = card.querySelector("img");
+    loadHnImage(story.url, imgEl).then(()=>{ if(imgEl.src) thumbEl.style.display="block"; });
+  }
+  return card;
+}
+
+async function loadNews(){
+  const row = document.getElementById("newsRow");
+  row.innerHTML = '<div class="loader" style="border-top-color:#4f8cff;margin:38px 20px;flex-shrink:0;"></div>';
+  try{
+    const ids = await(await fetch(`${HN_BASE}/${currentHnEndpoint}.json`)).json();
+    if(!Array.isArray(ids)||!ids.length){ row.innerHTML='<div style="color:rgba(255,255,255,0.4);padding:40px;">No stories found</div>'; return; }
+    document.getElementById("msNews").textContent = ids.length+"+";
+    let batch = ids.slice(0,40);
+    const stories = await Promise.all(batch.map(id=>fetch(`${HN_BASE}/item/${id}.json`).then(r=>r.json()).catch(()=>null)));
+    let filtered = stories.filter(s => s && s.title && s.type!=="comment");
+    if(currentHnFilter){
+      const kw = currentHnFilter.toLowerCase();
+      filtered = filtered.filter(s => s.title.toLowerCase().includes(kw) || (s.url||"").toLowerCase().includes(kw));
+    }
+    filtered = filtered.slice(0,15);
+    if(!filtered.length){ row.innerHTML='<div style="color:rgba(255,255,255,0.4);padding:40px;">No stories found for this filter</div>'; return; }
+    row.innerHTML = "";
+    filtered.forEach((story,i) => { const c=buildHnCard(story); c.style.animationDelay=Math.min(i*0.05,0.4)+'s'; row.appendChild(c); });
+  }catch(e){
+    console.error(e);
+    row.innerHTML='<div style="color:rgba(255,255,255,0.4);padding:40px;">Failed to load stories</div>';
+  }
+}
+
+document.getElementById("newsTabs").addEventListener("click",function(e){
+  if(!e.target.classList.contains("tab")) return;
+  this.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));
+  e.target.classList.add("active");
+  currentHnEndpoint = e.target.dataset.nendpoint || "topstories";
+  currentHnFilter   = e.target.dataset.nfilter   || "";
+  loadNews();
+});
+
+loadBlogs();
+loadNews();
+</script>
+
+<!-- POLL + UTILS + NEW FEATURES -->
+<script>
+const POLLS=[
+  {q:"What tech trend will dominate 2025?",opts:["Generative AI","Quantum Computing","AR/VR Headsets","Autonomous Vehicles"]},
+  {q:"Which do you prefer for reading?",opts:["Long-form articles","Short news snippets","Video summaries","Podcasts"]},
+  {q:"What's the biggest threat to tech today?",opts:["Data Privacy","AI Misuse","Cybercrime","Misinformation"]},
+  {q:"Best coding language to learn in 2025?",opts:["Python","Rust","TypeScript","Go"]},
+  {q:"How do you stay updated with news?",opts:["News apps","Social media","RSS feeds","Word of mouth"]},
+  {q:"What kind of content do you read most?",opts:["Tech blogs","World news","Science articles","Business analysis"]},
+  {q:"Which AI tool changed your workflow most?",opts:["ChatGPT","GitHub Copilot","Midjourney","Gemini"]},
+];
+const todayPoll=POLLS[new Date().getDate()%POLLS.length];
+const POLL_KEY="dracoVerse_poll_"+new Date().toDateString();
+
+function renderPoll(){
+  const saved=JSON.parse(localStorage.getItem(POLL_KEY)||"null");
+  let votes=JSON.parse(localStorage.getItem(POLL_KEY+"_votes")||JSON.stringify(todayPoll.opts.map(()=>Math.floor(Math.random()*80+20))));
+  const total=votes.reduce((a,b)=>a+b,0);
+  document.getElementById("pollQ").textContent=todayPoll.q;
+  if(saved!==null){
+    document.getElementById("pollOptions").innerHTML=todayPoll.opts.map((opt,i)=>{
+      const pct=Math.round(votes[i]/total*100);
+      return`<div class="pollOption result${i===saved?' chosen':''}">
+        <span style="min-width:120px;">${opt}</span>
+        <div class="pollBarWrap"><div class="pollBarFill" data-pct="${pct}" style="width:0%"></div></div>
+        <span class="pollPct">${pct}%</span>
+      </div>`;
+    }).join("");
+    document.getElementById("pollMeta").innerHTML=`✅ You voted: <strong>${todayPoll.opts[saved]}</strong> · ${total} total votes`;
+    // animate bars in next frame for smooth fill
+    requestAnimationFrame(()=>{
+      document.querySelectorAll("#pollOptions .pollBarFill").forEach(el=>{
+        requestAnimationFrame(()=>{ el.style.width = el.dataset.pct+"%"; });
+      });
+    });
+  } else {
+    document.getElementById("pollOptions").innerHTML=todayPoll.opts.map((opt,i)=>
+      `<div class="pollOption" data-idx="${i}">${opt}</div>`
+    ).join("");
+    document.getElementById("pollMeta").textContent=`${total} people have already voted today`;
+    document.getElementById("pollOptions").querySelectorAll(".pollOption").forEach(el=>{
+      el.addEventListener("click",function(){
+        const idx=+this.dataset.idx;
+        votes[idx]+=1;
+        localStorage.setItem(POLL_KEY,JSON.stringify(idx));
+        localStorage.setItem(POLL_KEY+"_votes",JSON.stringify(votes));
+        renderPoll();
+        fireConfetti();
+        toast("Vote recorded! 🗳️");
+      });
+    });
+  }
+}
+renderPoll();
+
+/* ── NEW: confetti burst on poll vote ── */
+function fireConfetti(){
+  const wrap=document.getElementById("pollWrap");
+  const colors=["#4f8cff","#7c4dff","#ff6b6b","#f5c542","#51cf66"];
+  for(let i=0;i<28;i++){
+    const c=document.createElement("div");
+    c.className="confetti";
+    c.style.left=Math.random()*100+"%";
+    c.style.background=colors[i%colors.length];
+    c.style.animationDelay=(Math.random()*0.25)+"s";
+    c.style.width=c.style.height=(4+Math.random()*6)+"px";
+    wrap.appendChild(c);
+    setTimeout(()=>c.remove(),2000);
+  }
+}
+
+window.addEventListener("scroll",()=>{
+  const d=document.documentElement;
+  const pct=(d.scrollTop/(d.scrollHeight-d.clientHeight))*100;
+  document.getElementById("readProgress").style.width=pct+"%";
+  document.getElementById("navbar").classList.toggle("scrolled",d.scrollTop>80);
+  document.getElementById("backTop").classList.toggle("show",d.scrollTop>400);
+  document.querySelectorAll(".reveal").forEach(el=>{
+    if(el.getBoundingClientRect().top<window.innerHeight*0.92)el.classList.add("in");
+  });
+  updateSectionDots();
+});
+setTimeout(()=>document.querySelectorAll(".reveal").forEach(el=>{
+  if(el.getBoundingClientRect().top<window.innerHeight*0.92)el.classList.add("in");
+}),120);
+
+window.openModal=id=>{document.getElementById(id).classList.add("show");document.body.style.overflow="hidden";};
+window.closeModal=id=>{document.getElementById(id).classList.remove("show");document.body.style.overflow="";};
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModal(m.id);}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){document.querySelectorAll(".modal.show").forEach(m=>closeModal(m.id));closeCmdk();toggleReadingDrawer(true);}});
+window.scrollSec=id=>document.getElementById(id)?.scrollIntoView({behavior:"smooth"});
+window.scrollRow=(id,dir)=>document.getElementById(id)?.scrollBy({left:dir*360,behavior:"smooth"});
+window.toast=function(msg,icon="✅"){
+  const s=document.getElementById("toastStack"),t=document.createElement("div");
+  t.className="toast";t.innerHTML=`<span style="font-size:18px;">${icon}</span><span>${msg}</span>`;
+  s.appendChild(t);
+  setTimeout(()=>{t.classList.add('out');setTimeout(()=>t.remove(),300);},3000);
+};
+window.subscribeNewsletter=function(){
+  const v=document.getElementById("nlEmail")?.value?.trim();
+  if(!v||!v.includes("@")){toast("Enter a valid email","❗");return;}
+  document.getElementById("nlEmail").value="";
+  toast("Subscribed! Welcome to the Verse 🐉");
+};
+
+document.addEventListener("keydown",e=>{
+  if(document.getElementById('cmdkPalette').classList.contains('show')) return;
+  if(e.key==="ArrowRight")document.getElementById("blogRow")?.scrollBy({left:360,behavior:"smooth"});
+  if(e.key==="ArrowLeft")document.getElementById("blogRow")?.scrollBy({left:-360,behavior:"smooth"});
+});
+
+function animateCount(el,target){
+  let c=0,step=Math.ceil(target/40);
+  const t=setInterval(()=>{c=Math.min(c+step,target);el.textContent=c;if(c>=target)clearInterval(t);},40);
+}
+document.querySelectorAll(".statNum").forEach(el=>{
+  new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting&&!e.target.dataset.animated){e.target.dataset.animated="1";const n=parseInt(e.target.textContent.replace(/\D/g,""))||0;if(n>1)animateCount(e.target,n);}
+  }),{threshold:0.5}).observe(el);
+});
+
+/* =========================================================
+   NEW FEATURE: DARK MODE TOGGLE (persisted)
+   ========================================================= */
+function applyTheme(dark){
+  document.body.classList.toggle('dark',dark);
+  document.getElementById('themeBtn').textContent = dark ? '☀️' : '🌙';
+  if(dark){
+    document.documentElement.style.setProperty('--page-bg-1','#0a0e1f');
+    document.documentElement.style.setProperty('--page-bg-2','#0c1326');
+    document.documentElement.style.setProperty('--page-bg-3','#0a0e1f');
+    document.documentElement.style.setProperty('--page-bg-4','#000000');
+  } else {
+    document.documentElement.style.setProperty('--page-bg-1','#ffffff');
+    document.documentElement.style.setProperty('--page-bg-2','#f0f4ff');
+    document.documentElement.style.setProperty('--page-bg-3','#e8ecff');
+    document.documentElement.style.setProperty('--page-bg-4','#10102a');
+  }
+}
+window.toggleTheme=function(){
+  const dark = !document.body.classList.contains('dark');
+  applyTheme(dark);
+  localStorage.setItem('dv_theme', dark?'dark':'light');
+  toast(dark? 'Dark mode on 🌙':'Light mode on ☀️');
+};
+(function initTheme(){
+  const saved=localStorage.getItem('dv_theme');
+  const prefers = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(saved ? saved==='dark' : prefers);
+})();
+
+/* =========================================================
+   NEW FEATURE: READING LIST / BOOKMARKS (persisted)
+   ========================================================= */
+function getBookmarks(){ try{return JSON.parse(localStorage.getItem('dv_bookmarks')||'[]');}catch(e){return [];} }
+function setBookmarks(arr){ localStorage.setItem('dv_bookmarks',JSON.stringify(arr)); }
+function isBookmarked(id){ return getBookmarks().some(b=>b.id===id); }
+window.toggleBookmark=function(id,title,emoji,btn){
+  let arr=getBookmarks();
+  if(arr.some(b=>b.id===id)){
+    arr=arr.filter(b=>b.id!==id);
+    btn.textContent='☆';btn.classList.remove('saved');
+    toast('Removed from reading list','🗑️');
+  } else {
+    arr.unshift({id,title,emoji});
+    btn.textContent='⭐';btn.classList.add('saved');
+    toast('Saved to reading list! 🔖');
+  }
+  setBookmarks(arr);
+  renderReadingList();
+};
+function renderReadingList(){
+  const arr=getBookmarks();
+  const list=document.getElementById('readingList');
+  if(!arr.length){list.innerHTML='<p style="color:#94a3b8;font-size:13px;text-align:center;margin-top:40px;">No saved blogs yet.<br>Tap ☆ on any blog card to save it here.</p>';return;}
+  list.innerHTML=arr.map(b=>`
+    <div class="readItem" onclick="document.getElementById('blogSearch').value='';window.scrollSec?scrollSec('blogsAnchor'):null;toggleReadingDrawer();">
+      <span class="catEmoji">${b.emoji||'📝'}</span>
+      <span class="readItemTitle">${b.title}</span>
+      <button class="removeRead" onclick="event.stopPropagation();removeBookmark('${b.id}')">✕</button>
+    </div>`).join("");
+}
+window.removeBookmark=function(id){
+  setBookmarks(getBookmarks().filter(b=>b.id!==id));
+  renderReadingList();
+  // refresh stars in blog grid if present
+  document.querySelectorAll('.bookmarkBtn.saved').forEach(b=>{});
+  toast('Removed','🗑️');
+};
+window.toggleReadingDrawer=function(forceClose){
+  const d=document.getElementById('readingDrawer'),o=document.getElementById('drawerOverlay');
+  const willShow = forceClose ? false : !d.classList.contains('show');
+  d.classList.toggle('show',willShow);
+  o.classList.toggle('show',willShow);
+  document.body.style.overflow = willShow ? 'hidden':'';
+  if(willShow) renderReadingList();
+};
+renderReadingList();
+
+/* =========================================================
+   NEW FEATURE: COMMAND PALETTE (Ctrl+K / Cmd+K)
+   ========================================================= */
+const CMDK_STATIC=[
+  {icon:'🏠',label:'Go to Top',action:()=>window.scrollTo({top:0,behavior:'smooth'})},
+  {icon:'📚',label:'Jump to Blogs',action:()=>scrollSec('blogsAnchor')},
+  {icon:'🗳️',label:'Jump to Daily Poll',action:()=>scrollSec('pollAnchor')},
+  {icon:'📰',label:'Jump to News',action:()=>scrollSec('newsAnchor')},
+  {icon:'🔖',label:'Open Reading List',action:()=>toggleReadingDrawer()},
+  {icon:'🌙',label:'Toggle Dark / Light Mode',action:()=>toggleTheme()},
+  {icon:'📚',label:'Open Blogs Page',action:()=>window.open('blogs.html','_blank')},
+  {icon:'📰',label:'Open News Page',action:()=>window.open('news.html','_blank')},
+  {icon:'💬',label:'Open Community',action:()=>window.open('community.html','_blank')},
+  {icon:'🛡️',label:'Open Privacy Policy',action:()=>window.open('policy.html','_blank')},
+];
+let cmdkActiveIdx=-1;
+window.openCmdk=function(){
+  document.getElementById('cmdkPalette').classList.add('show');
+  document.body.style.overflow='hidden';
+  const inp=document.getElementById('cmdkInput');
+  inp.value='';renderCmdkResults('');
+  setTimeout(()=>inp.focus(),50);
+};
+window.closeCmdk=function(){
+  document.getElementById('cmdkPalette').classList.remove('show');
+  document.body.style.overflow='';
+};
+function renderCmdkResults(q){
+  q=q.toLowerCase().trim();
+  const res=document.getElementById('cmdkResults');
+  let items=CMDK_STATIC.filter(i=>i.label.toLowerCase().includes(q));
+  let blogHits=[];
+  if(q && window.__allBlogs){
+    blogHits=window.__allBlogs.filter(b=>(b.title||'').toLowerCase().includes(q)).slice(0,5)
+      .map(b=>({icon:'📝',label:'Blog: '+(b.title||'Untitled'),action:()=>{closeCmdk();window.openBlogDetail&&window.openBlogDetail(b.id);}}));
+  }
+  const all=[...items,...blogHits];
+  cmdkActiveIdx = all.length?0:-1;
+  if(!all.length){res.innerHTML='<div class="cmdkEmpty">No results found</div>';return;}
+  res.innerHTML=all.map((i,idx)=>`<div class="cmdkResult${idx===0?' active':''}" data-idx="${idx}"><span class="cmdkResultIcon">${i.icon}</span><span>${i.label}</span></div>`).join("");
+  res.querySelectorAll('.cmdkResult').forEach((el,idx)=>{
+    el.addEventListener('click',()=>{ all[idx].action(); closeCmdk(); });
+  });
+  res.__items=all;
+}
+document.getElementById('cmdkInput').addEventListener('input',e=>renderCmdkResults(e.target.value));
+document.getElementById('cmdkInput').addEventListener('keydown',e=>{
+  const res=document.getElementById('cmdkResults');
+  const items=res.__items||[];
+  if(e.key==='ArrowDown'){e.preventDefault();cmdkActiveIdx=Math.min(cmdkActiveIdx+1,items.length-1);}
+  else if(e.key==='ArrowUp'){e.preventDefault();cmdkActiveIdx=Math.max(cmdkActiveIdx-1,0);}
+  else if(e.key==='Enter'){if(items[cmdkActiveIdx]){items[cmdkActiveIdx].action();closeCmdk();}return;}
+  else return;
+  res.querySelectorAll('.cmdkResult').forEach((el,idx)=>el.classList.toggle('active',idx===cmdkActiveIdx));
+  res.querySelectorAll('.cmdkResult')[cmdkActiveIdx]?.scrollIntoView({block:'nearest'});
+});
+document.addEventListener('keydown',e=>{
+  if((e.ctrlKey||e.metaKey) && e.key.toLowerCase()==='k'){
+    e.preventDefault();
+    document.getElementById('cmdkPalette').classList.contains('show') ? closeCmdk() : openCmdk();
+  }
+});
+
+/* =========================================================
+   NEW FEATURE: section scroll-spy dots
+   ========================================================= */
+const sectionDotEls=[...document.querySelectorAll('#sectionDots .sdot')];
+sectionDotEls.forEach(d=>d.addEventListener('click',()=>scrollSec(d.dataset.target)));
+function updateSectionDots(){
+  const mid=window.innerHeight/2;
+  let closest=null,closestDist=Infinity;
+  sectionDotEls.forEach(d=>{
+    const el=document.getElementById(d.dataset.target);
+    if(!el)return;
+    const r=el.getBoundingClientRect();
+    const dist=Math.abs(r.top+r.height/2-mid);
+    if(dist<closestDist){closestDist=dist;closest=d;}
+  });
+  sectionDotEls.forEach(d=>d.classList.toggle('active',d===closest));
+}
+updateSectionDots();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

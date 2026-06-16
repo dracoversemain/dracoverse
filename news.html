@@ -1,0 +1,2596 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🗞️</text></svg>">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Democratic India — India's Leading News Platform</title>
+    <meta name="description" content="The Democratic India — Latest news from India and around the world. Politics, Business, Technology, Sports, Entertainment and more.">
+    <style>
+
+
+        /* =========================================================
+   THE DEMOCRATIC INDIA - EXACT UI OVERRIDE
+   APPEND AT END OF EXISTING CSS ONLY
+========================================================= */
+
+:root{
+    --bg-primary:#0f1016;
+    --bg-secondary:#15171e;
+    --bg-tertiary:#262b36;
+    --border-color:#2b3040;
+    --text-primary:#ffffff;
+    --text-secondary:#9aa0ad;
+    --primary:#8d92ff;
+    --accent:#8d92ff;
+}
+
+/* BODY */
+body{
+    background:#0f1016;
+    color:#fff;
+    font-family:'Poppins','Segoe UI',sans-serif;
+}
+
+/* TOP BREAKING BAR */
+.ticker-wrap{
+    background:#ef4444;
+    border:none;
+    padding:12px 0;
+    height:48px;
+    display:flex;
+    align-items:center;
+}
+
+.ticker-content{
+    animation:none;
+    justify-content:flex-end;
+    width:100%;
+    padding-right:24px;
+    color:#fff;
+    font-weight:700;
+}
+
+.ticker-label{
+    background:#fff;
+    color:#ef4444;
+    padding:4px 14px;
+    border-radius:6px;
+    text-transform:uppercase;
+    font-size:12px;
+    letter-spacing:1px;
+}
+
+/* HEADER */
+.site-header{
+    background:#111319;
+    border-bottom:2px solid #7377ff;
+    padding:24px 36px;
+    position:relative;
+}
+
+.header-inner{
+    max-width:none;
+}
+
+.site-logo{
+    font-size:28px;
+    font-weight:800;
+    letter-spacing:-0.5px;
+}
+
+.site-logo span{
+    background:none;
+    -webkit-text-fill-color:#8d92ff;
+    color:#8d92ff;
+}
+
+.logo-subtitle{
+    margin-top:10px;
+    color:#7f8491;
+    font-size:14px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+/* CLOCK */
+.header-clock{
+    color:#a9adb7;
+    font-size:18px;
+    font-weight:700;
+}
+
+/* HEADER BUTTONS */
+.font-btn,
+.header-btn{
+    background:#2b303d;
+    border:none;
+    color:#fff;
+    border-radius:8px;
+    padding:10px 14px;
+    font-weight:700;
+    min-width:52px;
+}
+
+.header-btn:hover,
+.font-btn:hover,
+.header-btn.active{
+    background:#8d92ff;
+}
+
+/* NAV */
+.category-nav{
+    background:#111319;
+    border-bottom:1px solid #242938;
+}
+
+.category-inner{
+    gap:8px;
+    padding:16px 30px 0;
+}
+
+.cat-btn{
+    border:none;
+    border-radius:0;
+    background:transparent;
+    color:#9ea3af;
+    padding:12px 14px 18px;
+    font-weight:600;
+    font-size:15px;
+}
+
+.cat-btn.active{
+    color:#8d92ff;
+    background:transparent;
+    border-bottom:3px solid #8d92ff;
+}
+
+.cat-btn:hover{
+    background:transparent;
+    color:#fff;
+}
+
+/* MAIN LAYOUT */
+.page-container{
+    max-width:none;
+    padding:24px;
+    gap:24px;
+    grid-template-columns:320px 1fr 330px;
+}
+
+/* SIDEBARS */
+.sidebar-box,
+.widget{
+    background:#15171e;
+    border:1px solid #2b3040;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:none;
+}
+
+.sidebar-box-title,
+.widget-title{
+    background:transparent;
+    border-bottom:1px solid #2b3040;
+    color:#a7acb8;
+    font-size:14px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:18px 22px;
+}
+
+/* TODAY CARD */
+#timeDisplay{
+    font-size:52px !important;
+    font-weight:900 !important;
+    letter-spacing:-2px;
+}
+
+#dateDisplay{
+    font-size:18px;
+    color:#8d92ff;
+}
+
+/* SEARCH */
+.search-container,
+.widget .search-input{
+    padding:16px;
+}
+
+.search-input{
+    background:#2c313d;
+    border:none;
+    border-radius:12px;
+    height:48px;
+    color:#fff;
+    font-size:15px;
+}
+
+.search-input::placeholder{
+    color:#8b90a0;
+}
+
+/* CATEGORY LIST */
+.sidebar-link{
+    border:none;
+    padding:18px 22px;
+    font-size:16px;
+    color:#fff;
+}
+
+.sidebar-link:hover{
+    background:#20242e;
+}
+
+.sidebar-link.active{
+    border-left:3px solid #8d92ff;
+    background:#1a1e28;
+}
+
+/* MAIN FEED */
+.feed-toolbar{
+    background:transparent;
+    border:none;
+    padding:8px 0 24px;
+}
+
+.feed-info{
+    color:#a2a8b4;
+    font-size:28px;
+}
+
+.feed-info strong{
+    color:#fff;
+}
+
+.toolbar-right{
+    gap:14px;
+}
+
+/* AUTO REFRESH PILL */
+.refresh-badge{
+    background:#0d3127;
+    color:#31d67b;
+    padding:10px 16px;
+    border-radius:999px;
+    font-weight:700;
+}
+
+.refresh-dot{
+    background:#31d67b;
+}
+
+/* ARTICLES AREA */
+.articles-grid{
+    background:#15171e;
+    border:1px solid #2b3040;
+    border-radius:18px;
+    min-height:700px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* EMPTY STATE */
+.empty-state{
+    background:transparent;
+    border:none;
+}
+
+.empty-icon{
+    font-size:70px;
+    opacity:.8;
+}
+
+.empty-title{
+    font-size:44px;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.empty-desc{
+    font-size:24px;
+    color:#8f95a3;
+}
+
+.hero-read-btn{
+    background:#8d92ff;
+    border-radius:12px;
+    padding:14px 30px;
+    font-size:18px;
+}
+
+/* RIGHT INFO CARD */
+.widget:last-child .share-btns{
+    padding:18px;
+}
+
+.widget div[style*="font-size: 18px"]{
+    font-size:36px !important;
+    font-weight:900 !important;
+}
+
+.widget div[style*="font-size: 12px"]{
+    color:#9ca2af !important;
+    line-height:2 !important;
+}
+
+/* STATS */
+.stat-box{
+    background:#20242e;
+    border-radius:12px;
+}
+
+.stat-value{
+    color:#fff;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111319;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#363c49;
+    border-radius:20px;
+}
+
+/* ARTICLE CARDS HIDDEN FOR EMPTY-STATE LOOK */
+.article-card{
+    border-radius:16px;
+    background:#20242e;
+    border:1px solid #2b3040;
+}
+
+/* MOBILE */
+@media (max-width:1400px){
+    .page-container{
+        grid-template-columns:1fr;
+    }
+}
+
+/* ===== EXACT TYPOGRAPHY & COLORS ===== */
+
+body{
+    background:#0f1117 !important;
+    color:#ffffff !important;
+    font-family:Inter,Segoe UI,sans-serif !important;
+}
+
+:root{
+    --bg-primary:#0f1117 !important;
+    --bg-secondary:#151922 !important;
+    --bg-tertiary:#252b38 !important;
+
+    --text-primary:#ffffff !important;
+    --text-secondary:#8e95a3 !important;
+    --text-tertiary:#6f7787 !important;
+
+    --primary:#8d92ff !important;
+    --accent:#8d92ff !important;
+
+    --border-color:#262d3b !important;
+}
+
+/* ALL TEXT */
+h1,h2,h3,h4,h5,h6,
+.site-logo,
+.empty-title,
+.modal-title,
+.drawer-title{
+    color:#ffffff !important;
+    font-weight:800 !important;
+}
+
+p,
+span,
+div,
+.feed-info,
+.article-desc,
+.modal-text,
+.stat-label,
+.logo-subtitle{
+    color:#8e95a3;
+}
+
+/* FORCE WHITE IMPORTANT TEXT */
+.site-logo,
+.article-title,
+.empty-title,
+.modal-title,
+.bookmarked-article-title,
+.stat-value,
+.feed-info strong,
+.header-clock{
+    color:#ffffff !important;
+}
+
+/* LOGO */
+.site-logo{
+    font-size:34px !important;
+    font-weight:900 !important;
+}
+
+.site-logo span{
+    color:#8d92ff !important;
+    -webkit-text-fill-color:#8d92ff !important;
+}
+
+.logo-subtitle{
+    color:#747d8f !important;
+    font-size:14px !important;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+/* NAVIGATION */
+.cat-btn{
+    color:#9aa1af !important;
+    font-weight:600 !important;
+}
+
+.cat-btn.active{
+    color:#8d92ff !important;
+}
+
+.cat-btn:hover{
+    color:#ffffff !important;
+}
+
+/* SIDEBAR TEXT */
+.sidebar-link{
+    color:#ffffff !important;
+    font-weight:600;
+}
+
+.sidebar-box-title,
+.widget-title{
+    color:#a3a9b7 !important;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-weight:800;
+}
+
+/* SEARCH */
+.search-input{
+    background:#2c313d !important;
+    color:#ffffff !important;
+}
+
+.search-input::placeholder{
+    color:#8e95a3 !important;
+}
+
+/* BUTTONS */
+.font-btn,
+.header-btn,
+.share-btn{
+    background:#2b303d !important;
+    color:#ffffff !important;
+    font-weight:700;
+}
+
+.font-btn:hover,
+.header-btn:hover,
+.share-btn:hover,
+.header-btn.active{
+    background:#8d92ff !important;
+    color:#ffffff !important;
+}
+
+/* TODAY CLOCK */
+#timeDisplay{
+    color:#ffffff !important;
+    font-weight:900 !important;
+    font-size:52px !important;
+}
+
+#dateDisplay{
+    color:#8e95a3 !important;
+}
+
+/* FEED */
+.feed-info{
+    color:#8e95a3 !important;
+}
+
+.feed-info strong{
+    color:#ffffff !important;
+}
+
+/* EMPTY STATE */
+.empty-title{
+    color:#ffffff !important;
+}
+
+.empty-desc{
+    color:#8e95a3 !important;
+}
+
+/* TRENDING */
+.trending-item{
+    color:#ffffff !important;
+}
+
+.trending-item:hover{
+    color:#8d92ff !important;
+}
+
+/* ARTICLE CARDS */
+.article-title{
+    color:#ffffff !important;
+    font-weight:700;
+}
+
+.article-desc{
+    color:#8e95a3 !important;
+}
+
+.article-source{
+    color:#8d92ff !important;
+}
+
+/* RIGHT INFO PANEL */
+.widget{
+    color:#ffffff;
+}
+
+.widget *{
+    color:inherit;
+}
+
+/* LINKS */
+a{
+    color:#8d92ff !important;
+}
+
+a:hover{
+    color:#a6aaff !important;
+}
+
+/* BORDER STYLE */
+.sidebar-box,
+.widget,
+.article-card,
+.feed-toolbar,
+.articles-grid{
+    border-color:#262d3b !important;
+}
+
+/* REMOVE BLUE DEFAULTS */
+*{
+    text-shadow:none !important;
+}
+
+
+
+/* =========================================================
+   🔥 EXTRA UI ENHANCEMENT PACK (APPEND ONLY)
+   DO NOT MODIFY EXISTING CSS
+========================================================= */
+
+/* ===== SMOOTHER SCROLL ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== CUSTOM SCROLLBAR ===== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--bg-tertiary);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* ===== GLASS EFFECT UTILITIES ===== */
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-dark {
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(12px);
+}
+
+/* ===== SHADOW SYSTEM ===== */
+.shadow-sm { box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+.shadow-md { box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+.shadow-lg { box-shadow: 0 12px 30px rgba(0,0,0,0.2); }
+.shadow-glow { box-shadow: 0 0 20px rgba(37,99,235,0.4); }
+
+/* ===== BORDER RADIUS SCALE ===== */
+.rounded-xs { border-radius: 2px; }
+.rounded-sm { border-radius: 4px; }
+.rounded-md { border-radius: 8px; }
+.rounded-lg { border-radius: 16px; }
+.rounded-xl { border-radius: 24px; }
+.rounded-full { border-radius: 999px; }
+
+/* ===== SPACING SYSTEM (MARGIN) ===== */
+.m-1 { margin: 4px; }
+.m-2 { margin: 8px; }
+.m-3 { margin: 12px; }
+.m-4 { margin: 16px; }
+.m-5 { margin: 20px; }
+.m-6 { margin: 24px; }
+.m-8 { margin: 32px; }
+.m-10 { margin: 40px; }
+
+/* top */
+.mt-1 { margin-top: 4px; }
+.mt-2 { margin-top: 8px; }
+.mt-3 { margin-top: 12px; }
+.mt-4 { margin-top: 16px; }
+.mt-5 { margin-top: 20px; }
+.mt-6 { margin-top: 24px; }
+.mt-8 { margin-top: 32px; }
+.mt-10 { margin-top: 40px; }
+
+/* bottom */
+.mb-1 { margin-bottom: 4px; }
+.mb-2 { margin-bottom: 8px; }
+.mb-3 { margin-bottom: 12px; }
+.mb-4 { margin-bottom: 16px; }
+.mb-5 { margin-bottom: 20px; }
+.mb-6 { margin-bottom: 24px; }
+.mb-8 { margin-bottom: 32px; }
+.mb-10 { margin-bottom: 40px; }
+
+/* ===== PADDING SYSTEM ===== */
+.p-1 { padding: 4px; }
+.p-2 { padding: 8px; }
+.p-3 { padding: 12px; }
+.p-4 { padding: 16px; }
+.p-5 { padding: 20px; }
+.p-6 { padding: 24px; }
+.p-8 { padding: 32px; }
+.p-10 { padding: 40px; }
+
+/* ===== FLEX HELPERS ===== */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.flex-center { display:flex; align-items:center; justify-content:center; }
+.flex-between { display:flex; justify-content:space-between; align-items:center; }
+.flex-around { display:flex; justify-content:space-around; }
+
+/* ===== TEXT UTILITIES ===== */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.text-sm { font-size: 12px; }
+.text-md { font-size: 14px; }
+.text-lg { font-size: 18px; }
+.text-xl { font-size: 24px; }
+.text-2xl { font-size: 32px; }
+
+.font-bold { font-weight: 700; }
+.font-black { font-weight: 900; }
+
+/* ===== COLOR HELPERS ===== */
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-accent { color: var(--accent); }
+.text-danger { color: var(--danger); }
+.text-success { color: var(--success); }
+
+.bg-primary { background: var(--bg-primary); }
+.bg-secondary { background: var(--bg-secondary); }
+.bg-tertiary { background: var(--bg-tertiary); }
+
+/* ===== HOVER ANIMATIONS ===== */
+.hover-lift {
+    transition: 0.3s ease;
+}
+.hover-lift:hover {
+    transform: translateY(-6px);
+}
+
+.hover-glow:hover {
+    box-shadow: 0 0 20px rgba(37,99,235,0.5);
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* ===== BUTTON ENHANCEMENTS ===== */
+.btn-animate {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-animate::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: -100%;
+    background: rgba(255,255,255,0.1);
+    transition: 0.4s;
+}
+
+.btn-animate:hover::after {
+    left: 100%;
+}
+
+/* ===== CARD ENHANCEMENTS ===== */
+.card-hover {
+    transition: 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* ===== FADE ANIMATIONS ===== */
+.fade-in {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== PULSE EFFECT ===== */
+.pulse {
+    animation: pulseAnim 2s infinite;
+}
+
+@keyframes pulseAnim {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.05); opacity: 0.7; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* ===== GRADIENT BACKGROUNDS ===== */
+.bg-gradient-blue {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.bg-gradient-accent {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* ===== IMAGE EFFECTS ===== */
+.img-hover {
+    transition: 0.3s ease;
+}
+
+.img-hover:hover {
+    transform: scale(1.03);
+    filter: brightness(1.1);
+}
+
+/* ===== LOADING SKELETON VARIANTS ===== */
+.skeleton-text {
+    height: 12px;
+    width: 100%;
+    border-radius: 4px;
+    background: var(--bg-tertiary);
+    animation: shimmer 1.5s infinite;
+}
+
+.skeleton-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--bg-tertiary);
+    animation: shimmer 1.5s infinite;
+}
+
+/* ===== VISIBILITY HELPERS ===== */
+.hidden { display: none !important; }
+.invisible { visibility: hidden; }
+
+/* ===== CURSOR HELPERS ===== */
+.cursor-pointer { cursor: pointer; }
+.cursor-default { cursor: default; }
+
+/* ===== TRANSITION GLOBAL ===== */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+/* ===== RESPONSIVE HELPERS ===== */
+@media (max-width: 768px) {
+    .hide-mobile { display: none !important; }
+    .text-center-mobile { text-align: center; }
+}
+
+@media (max-width: 480px) {
+    .text-sm-mobile { font-size: 12px; }
+}
+
+/* ===== EXTRA MICRO INTERACTIONS ===== */
+.pop {
+    animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+    0% { transform: scale(0.9); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.bounce-hover:hover {
+    animation: bounce 0.5s;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+/* ===== END OF EXTRA PACK ===== */
+
+        /* ===== ROOT VARIABLES ===== */
+        :root {
+            --fs-base: 16px;
+            --primary: #2563eb;
+            --primary-dark: #1e40af;
+            --accent: #f59e0b;
+            --accent-dark: #d97706;
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-tertiary: #334155;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-tertiary: #94a3b8;
+            --border-color: #475569;
+            --success: #10b981;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+        }
+
+        html[data-theme="light"] {
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8fafc;
+            --bg-tertiary: #e2e8f0;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-tertiary: #64748b;
+            --border-color: #cbd5e1;
+        }
+
+        /* ===== GLOBAL STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: var(--fs-base);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* ===== TICKER ===== */
+        .ticker-wrap {
+            background: linear-gradient(90deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
+            padding: 10px 0;
+            overflow: hidden;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .ticker-content {
+            display: flex;
+            animation: scroll-left 40s linear infinite;
+            white-space: nowrap;
+            gap: 20px;
+        }
+
+        .ticker-content:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scroll-left {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .ticker-label {
+            font-weight: bold;
+            color: var(--text-primary);
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        /* ===== HEADER ===== */
+        .site-header {
+            background-color: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 2000px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .site-logo {
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        .site-logo span {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .logo-subtitle {
+            font-size: 12px;
+            color: var(--text-tertiary);
+            display: block;
+            margin-top: 2px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .header-clock {
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .font-controls {
+            display: flex;
+            gap: 8px;
+        }
+
+        .font-btn {
+            background-color: var(--bg-tertiary);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+
+        .font-btn:hover {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .header-btn {
+            background: none;
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 14px;
+        }
+
+        .header-btn:hover,
+        .header-btn.active {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        /* ===== NAVIGATION ===== */
+        .category-nav {
+            background-color: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .category-inner {
+            display: flex;
+            gap: 10px;
+            padding: 10px 20px;
+            max-width: 2000px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .cat-btn {
+            background: none;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s;
+            font-size: 14px;
+        }
+
+        .cat-btn:hover,
+        .cat-btn.active {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+
+        /* ===== PAGE CONTAINER ===== */
+        .page-container {
+            display: grid;
+            grid-template-columns: 280px 1fr 320px;
+            gap: 20px;
+            padding: 20px;
+            max-width: 2000px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 1400px) {
+            .page-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .left-sidebar,
+            .right-sidebar {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-container {
+                padding: 10px;
+            }
+        }
+
+        /* ===== SIDEBAR ===== */
+        .sidebar-box {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        .sidebar-box-title {
+            background-color: var(--bg-tertiary);
+            padding: 12px 16px;
+            font-weight: bold;
+            font-size: 14px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .search-container {
+            padding: 12px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px 12px;
+            background-color: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            border-radius: 4px;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .search-input::placeholder {
+            color: var(--text-tertiary);
+        }
+
+        .sidebar-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            border-left: 3px solid transparent;
+            cursor: pointer;
+            transition: all 0.2s;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 14px;
+        }
+
+        .sidebar-link:last-child {
+            border-bottom: none;
+        }
+
+        .sidebar-link:hover {
+            background-color: var(--bg-tertiary);
+            color: var(--accent);
+        }
+
+        /* ===== STATS GRID ===== */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            padding: 12px;
+        }
+
+        .stat-box {
+            background-color: var(--bg-tertiary);
+            padding: 12px;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: var(--text-tertiary);
+            margin-top: 4px;
+        }
+
+        /* ===== SHARE BUTTONS ===== */
+        .share-btns {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 12px;
+        }
+
+        .share-btn {
+            padding: 10px 14px;
+            background-color: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .share-btn:hover {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* ===== MAIN FEED ===== */
+        .feed-section {
+            min-height: 600px;
+        }
+
+        .feed-toolbar {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px 8px 0 0;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .feed-info {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .refresh-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: var(--text-tertiary);
+        }
+
+        .refresh-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .toolbar-right {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        /* ===== ARTICLES GRID ===== */
+        .articles-grid {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 16px;
+            padding: 16px;
+        }
+
+        .article-card {
+            background-color: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .article-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+            border-color: var(--primary);
+        }
+
+        .article-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background-color: var(--bg-primary);
+        }
+
+        .article-content {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .article-source {
+            font-size: 12px;
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .article-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            line-height: 1.4;
+            flex: 1;
+        }
+
+        .article-desc {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .article-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px solid var(--border-color);
+            font-size: 12px;
+            color: var(--text-tertiary);
+        }
+
+        .article-time {
+            flex: 1;
+        }
+
+        .article-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .article-btn {
+            background: none;
+            border: none;
+            color: var(--text-tertiary);
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.2s;
+        }
+
+        .article-btn:hover {
+            color: var(--accent);
+            transform: scale(1.2);
+        }
+
+        .article-btn.bookmarked {
+            color: var(--warning);
+        }
+
+        /* ===== EMPTY STATE ===== */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            grid-column: 1/-1;
+        }
+
+        .empty-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        .empty-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .empty-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .hero-read-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+
+        .hero-read-btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        /* ===== MODALS ===== */
+        .article-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            overflow-y: auto;
+        }
+
+        .article-modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background-color: var(--bg-secondary);
+            border-radius: 12px;
+            max-width: 800px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .modal-header {
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+            background-color: var(--bg-tertiary);
+        }
+
+        .modal-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .modal-close-btn {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: rgba(0, 0, 0, 0.5);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .modal-close-btn:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+
+        .modal-body {
+            padding: 30px;
+        }
+
+        .modal-source {
+            font-size: 12px;
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .modal-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .modal-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            flex-wrap: wrap;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .modal-text {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .modal-actions button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+
+        .modal-read-btn {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .modal-read-btn:hover {
+            background-color: var(--primary-dark);
+        }
+
+        .modal-bookmark-btn {
+            background-color: var(--bg-tertiary);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+        }
+
+        .modal-bookmark-btn:hover,
+        .modal-bookmark-btn.bookmarked {
+            background-color: var(--warning);
+            color: white;
+            border-color: var(--warning);
+        }
+
+        /* ===== BOOKMARKS DRAWER ===== */
+        .bookmarks-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+        }
+
+        .bookmarks-overlay.active {
+            display: block;
+        }
+
+        .bookmarks-drawer {
+            position: fixed;
+            right: -400px;
+            top: 0;
+            width: 400px;
+            height: 100vh;
+            background-color: var(--bg-secondary);
+            border-left: 1px solid var(--border-color);
+            z-index: 1001;
+            transition: right 0.3s ease;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .bookmarks-drawer.active {
+            right: 0;
+        }
+
+        .drawer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px;
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            background-color: var(--bg-secondary);
+        }
+
+        .drawer-title {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .bookmarked-article {
+            border-bottom: 1px solid var(--border-color);
+            padding: 16px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .bookmarked-article:hover {
+            background-color: var(--bg-tertiary);
+        }
+
+        .bookmarked-article-title {
+            font-weight: bold;
+            margin-bottom: 6px;
+            color: var(--text-primary);
+        }
+
+        .bookmarked-article-source {
+            font-size: 12px;
+            color: var(--text-tertiary);
+            margin-bottom: 8px;
+        }
+
+        .bookmarked-article-remove {
+            color: var(--danger);
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .bookmarked-article-remove:hover {
+            color: var(--warning);
+        }
+
+        /* ===== WIDGETS ===== */
+        .widget {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        .widget-title {
+            background-color: var(--bg-tertiary);
+            padding: 12px 16px;
+            font-weight: bold;
+            font-size: 14px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .trending-item {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .trending-item:last-child {
+            border-bottom: none;
+        }
+
+        .trending-item:hover {
+            background-color: var(--bg-tertiary);
+            color: var(--accent);
+        }
+
+        .trending-number {
+            color: var(--accent);
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .trending-text {
+            font-size: 13px;
+        }
+
+        /* ===== KEYBOARD HINTS ===== */
+        .kb-hint {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px;
+            z-index: 1100;
+            max-width: 300px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .kb-hint.active {
+            display: block;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .kb-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 13px;
+        }
+
+        .kb-row:last-child {
+            margin-bottom: 0;
+        }
+
+        kbd {
+            background-color: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        /* ===== BACK TO TOP ===== */
+        .back-to-top {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.2s;
+            z-index: 500;
+        }
+
+        .back-to-top.active {
+            display: block;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+
+        /* ===== TOAST ===== */
+        .toast {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--success);
+            color: white;
+            padding: 16px 24px;
+            border-radius: 4px;
+            z-index: 1200;
+            animation: slideUp 0.3s ease;
+        }
+
+        .toast.active {
+            display: block;
+        }
+
+        .toast.error {
+            background-color: var(--danger);
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translate(-50%, 20px);
+            }
+            to {
+                opacity: 1;
+                transform: translate(-50%, 0);
+            }
+        }
+
+        /* ===== LOADING ANIMATION ===== */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid var(--border-color);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .skeleton {
+            background: linear-gradient(90deg, var(--bg-tertiary) 0%, var(--bg-secondary) 50%, var(--bg-tertiary) 100%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        .article-card{
+    overflow:hidden;
+    border-radius:18px;
+}
+
+.article-card img{
+    height:220px;
+    object-fit:cover;
+    transition:transform .4s ease;
+}
+
+.article-card:hover img{
+    transform:scale(1.05);
+}
+
+.article-title{
+    line-height:1.35;
+    font-size:1.15rem;
+}
+
+.article-desc{
+    line-height:1.7;
+}
+
+.article-card:hover{
+    transform:translateY(-6px);
+}
+    </style>
+</head>
+<body>
+    <!-- ===== TICKER ===== -->
+    <div class="ticker-wrap">
+        <div class="ticker-content" id="tickerContent">
+            <span class="ticker-label">Breaking</span>
+            <span id="tickerText">Loading breaking news...</span>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div onclick="location.reload()" style="cursor: pointer;">
+                <div class="site-logo">
+                    🗞️ <span>The Democratic</span>&nbsp;India
+                </div>
+                <span class="logo-subtitle">India's Voice · Truth First</span>
+            </div>
+            <div class="header-right">
+                <div class="header-clock" id="headerClock">🕐 00:00:00</div>
+                <div class="font-controls">
+                    <button class="font-btn" id="fontDecrease" title="Decrease font size">A−</button>
+                    <button class="font-btn" id="fontIncrease" title="Increase font size">A+</button>
+                </div>
+                <button class="header-btn" id="toggleView" title="Toggle view">☰ List</button>
+                <button class="header-btn" id="bookmarksBtn" title="Bookmarks (B)">🔖 </button>
+                <button class="header-btn" id="helpBtn" title="Keyboard shortcuts (?)">⌨️</button>
+                <button class="header-btn" id="themeBtn" title="Toggle theme (T)">☀️ Light</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="category-nav">
+        <div class="category-inner" id="categoryNav"></div>
+    </nav>
+
+    <!-- ===== PAGE CONTAINER ===== -->
+    <div class="page-container">
+        <!-- ===== LEFT SIDEBAR ===== -->
+        <aside class="left-sidebar">
+            <div class="sidebar-box">
+                <div class="sidebar-box-title">📅 Today</div>
+                <div style="padding: 14px 18px; font-size: 12px; color: var(--text-secondary); line-height: 1.8;">
+                    <div style="font-size: 20px; font-weight: 900; color: var(--text-primary); font-variant-numeric: tabular-nums;" id="timeDisplay">00:00:00</div>
+                    <div id="dateDisplay">Monday, 15 June 2026</div>
+                </div>
+            </div>
+
+            <div class="sidebar-box">
+                <div class="search-container">
+                    <input id="sidebarSearch" class="search-input" placeholder="🔍 Search news... (Ctrl+K)" type="text">
+                </div>
+                <div class="sidebar-box-title">📂 Categories</div>
+                <div id="categoriesList"></div>
+            </div>
+
+            <div class="sidebar-box">
+                <div class="sidebar-box-title">📊 Stats</div>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-value" id="statArticles">0</div>
+                        <div class="stat-label">Articles</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="statSaved">0</div>
+                        <div class="stat-label">Saved</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="statTopics">0</div>
+                        <div class="stat-label">Topics</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="statUpdates">Live</div>
+                        <div class="stat-label">Updates</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-box">
+                <div class="sidebar-box-title">📤 Share App</div>
+                <div class="share-btns">
+                    <button class="share-btn share-twitter" onclick="shareApp('twitter')">𝕏 Twitter</button>
+                    <button class="share-btn share-whatsapp" onclick="shareApp('whatsapp')">💬 WhatsApp</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ===== MAIN FEED ===== -->
+        <main class="feed-section">
+            <div class="feed-toolbar">
+                <div class="feed-info">Showing <strong id="articleCount">0</strong> of <strong id="totalArticles">0</strong> articles
+                    <span style="margin-left: 10px; font-size: 11px; color: var(--text-secondary);" id="updateTime">Updated just now</span>
+                </div>
+                <div class="toolbar-right">
+                    <div class="refresh-badge">
+                        <span class="refresh-dot"></span>
+                        Auto-refresh <span id="refreshTimer">5:00</span>
+                    </div>
+                    <button class="header-btn" id="refreshBtn" title="Refresh now">↺ Refresh</button>
+                    <button class="header-btn active" id="autoRefreshBtn" title="Toggle auto-refresh">⏸ Auto</button>
+                </div>
+            </div>
+            <div class="articles-grid" id="articlesGrid"></div>
+        </main>
+
+        <!-- ===== RIGHT SIDEBAR ===== -->
+        <aside class="right-sidebar">
+            <div class="widget">
+                <div class="widget-title">🔍 Search</div>
+                <div style="padding: 12px 14px;">
+                    <input id="rightSearch" class="search-input" placeholder="Search news..." type="text">
+                </div>
+            </div>
+
+            <div class="widget">
+                <div class="widget-title">🔥 Trending Now</div>
+                <div id="trendingList"></div>
+            </div>
+
+            <div class="widget">
+                <div style="padding: 18px;">
+                    <div style="font-size: 18px; font-weight: 800; margin-bottom: 8px;">🗞️ The Democratic India</div>
+                    <div style="font-size: 12px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">Your trusted source for unbiased Indian and world news. Get the latest updates on politics, business, technology, and more.</div>
+                    <div style="font-size: 11px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 4px;">
+                        <span>📰 Live news updates</span>
+                        <span>🔖 Save articles for later</span>
+                        <span>🔊 Listen to articles</span>
+                        <span>🎨 Customizable theme</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="widget">
+                <div class="widget-title">📤 Share The Democratic India</div>
+                <div class="share-btns">
+                    <button class="share-btn share-twitter" onclick="shareApp('twitter')">𝕏 Twitter</button>
+                    <button class="share-btn share-whatsapp" onclick="shareApp('whatsapp')">💬 WhatsApp</button>
+                    <button class="share-btn share-facebook" onclick="shareApp('facebook')">👤 Facebook</button>
+                    <button class="share-btn share-copy" onclick="shareApp('copy')">🔗 Copy</button>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ===== ARTICLE MODAL ===== -->
+    <div class="article-modal" id="articleModal">
+        <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <!-- ===== BOOKMARKS DRAWER ===== -->
+    <div class="bookmarks-overlay" id="bookmarksOverlay"></div>
+    <div class="bookmarks-drawer" id="bookmarksDrawer">
+        <div class="drawer-header">
+            <div class="drawer-title">🔖 Saved Articles</div>
+            <button class="modal-close-btn" onclick="toggleBookmarks()">✕</button>
+        </div>
+        <div id="bookmarksList" style="flex: 1; overflow-y: auto;"></div>
+    </div>
+
+    <!-- ===== KEYBOARD HINTS ===== -->
+    <div class="kb-hint" id="kbHint">
+        <div style="font-weight: 700; margin-bottom: 8px; color: var(--text-primary);">⌨️ Shortcuts</div>
+        <div class="kb-row"><span>Close modal</span><kbd>Esc</kbd></div>
+        <div class="kb-row"><span>Search</span><kbd>Ctrl+K</kbd></div>
+        <div class="kb-row"><span>Bookmarks</span><kbd>B</kbd></div>
+        <div class="kb-row"><span>Theme</span><kbd>T</kbd></div>
+        <div class="kb-row"><span>This panel</span><kbd>?</kbd></div>
+    </div>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+
+    <!-- ===== TOAST ===== -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // ===== CONFIG =====
+        const CONFIG = {
+            apiUrl: 'https://newsapi.org/v2',
+            apiKey: 'demo', // Using demo key; replace with your free API key from newsapi.org
+            categories: [
+                { id: 'top', label: '📰 Top Stories', emoji: '📰', query: 'India' },
+                { id: 'india', label: '🇮🇳 India', emoji: '🇮🇳', query: 'India' },
+                { id: 'world', label: '🌍 World', emoji: '🌍', query: 'world' },
+                { id: 'politics', label: '🏛️ Politics', emoji: '🏛️', query: 'Indian politics' },
+                { id: 'business', label: '💼 Business', emoji: '💼', query: 'business India' },
+                { id: 'tech', label: '💻 Technology', emoji: '💻', query: 'technology' },
+                { id: 'sports', label: '🏏 Sports', emoji: '🏏', query: 'sports India' },
+                { id: 'entertainment', label: '🎬 Entertainment', emoji: '🎬', query: 'entertainment' }
+            ],
+            refreshInterval: 300000, // 5 minutes
+            mockNews: true // Use mock data if API fails
+        };
+
+        // ===== STATE =====
+        let state = {
+            articles: [],
+            bookmarks: [],
+            currentCategory: 'top',
+            searchQuery: '',
+            currentFontSize: 16,
+            theme: localStorage.getItem('theme') || 'dark',
+            autoRefresh: true,
+            refreshCountdown: 300
+        };
+
+        // ===== UTILITY FUNCTIONS =====
+        function log(msg, data) {
+            console.log(`[News App] ${msg}`, data || '');
+        }
+
+        function showToast(msg, type = 'success') {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('error');
+            if (type === 'error') toast.classList.add('error');
+            toast.classList.add('active');
+            setTimeout(() => toast.classList.remove('active'), 3000);
+        }
+
+        function formatTime(date) {
+            return new Date(date).toLocaleDateString('en-IN', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+        }
+
+        function timeAgo(date) {
+            const now = new Date();
+            const diff = now - new Date(date);
+            const minutes = Math.floor(diff / 60000);
+            const hours = Math.floor(diff / 3600000);
+            const days = Math.floor(diff / 86400000);
+
+            if (minutes < 1) return 'Just now';
+            if (minutes < 60) return `${minutes}m ago`;
+            if (hours < 24) return `${hours}h ago`;
+            return `${days}d ago`;
+        }
+
+        function generateMockNews() {
+            function generateMockNews(category = 'top') {
+
+    const categoryNews = {
+        top: [
+            'Breaking: Major National Development Announced',
+            'Government unveils new economic roadmap',
+            'Markets react positively to policy changes'
+        ],
+        india: [
+            'India launches nationwide infrastructure project',
+            'New education reforms announced',
+            'Major metro expansion approved'
+        ],
+        world: [
+            'Global leaders meet for climate summit',
+            'International markets show strong recovery',
+            'New diplomatic agreements signed'
+        ],
+        politics: [
+            'Parliament debates key legislation',
+            'Election strategy discussions intensify',
+            'Major political alliance announced'
+        ],
+        business: [
+            'Sensex reaches new highs',
+            'Startup funding surges this quarter',
+            'Corporate earnings exceed expectations'
+        ],
+        technology: [
+            'AI innovation transforms industries',
+            'Indian tech firms expand globally',
+            'New semiconductor investments announced'
+        ],
+        sports: [
+            'India wins thrilling cricket series',
+            'Olympic preparation enters final phase',
+            'Football league breaks attendance records'
+        ],
+        entertainment: [
+            'Blockbuster film dominates box office',
+            'Streaming platform releases new originals',
+            'Award ceremony highlights top talent'
+        ]
+    };
+
+    const headlines = categoryNews[category] || categoryNews.top;
+
+    return Array.from({ length: 12 }, (_, i) => ({
+        id: i,
+        title: headlines[i % headlines.length],
+        description: `Detailed coverage and analysis of ${headlines[i % headlines.length].toLowerCase()}.`,
+        urlToImage: `https://picsum.photos/600/400?random=${category}${i}`,
+        url: `#article-${category}-${i}`,
+        publishedAt: new Date(Date.now() - Math.random() * 86400000).toISOString(),
+        source: {
+            name: category.charAt(0).toUpperCase() + category.slice(1) + ' Desk'
+        },
+        content: `${headlines[i % headlines.length]} full report and detailed analysis.`
+    }));
+}
+let searchTimer;
+
+function searchNews(query){
+    clearTimeout(searchTimer);
+
+    searchTimer = setTimeout(()=>{
+        state.searchQuery = query;
+        renderArticles();
+    },200);
+}
+            const sources = ['Times of India', 'NDTV', 'Hindustan Times', 'India Today', 'The Hindu', 'Economic Times', 'Business Standard', 'Moneycontrol'];
+            const headlines = [
+                'Parliament Session begins with key bills on agenda',
+                'India GDP growth forecast revised upward to 7.2% for FY2025',
+                'Supreme Court delivers landmark verdict on electoral bonds',
+                'India-Pakistan tensions rise at Line of Control',
+                'G20 Summit: PM Modi chairs crucial bilateral meetings',
+                'Market Update: Sensex crosses 80,000 milestone',
+                'ISRO announces next Chandrayaan mission timeline',
+                'India launches new digital payment initiative',
+                'Tech startups receive record funding in Q2',
+                'Cricket: India wins crucial match against Australia'
+            ];
+
+            const articles = [];
+            for (let i = 0; i < 12; i++) {
+                articles.push({
+                    id: i,
+                    title: headlines[i % headlines.length],
+                    description: `Breaking news update on ${headlines[i % headlines.length].toLowerCase()}. Click to read more details and analysis.`,
+                    urlToImage: `https://picsum.photos/600/400?text=${encodeURIComponent(headlines[i % headlines.length])}`,
+                    url: 'https://example.com/article',
+                    publishedAt: new Date(Date.now() - Math.random() * 86400000).toISOString(),
+                    source: { name: sources[Math.floor(Math.random() * sources.length)] },
+                    content: `This is a detailed news article about ${headlines[i % headlines.length].toLowerCase()}. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.`
+                });
+            }
+            return articles;
+        }
+
+        async function fetchNews(category = 'top') {
+            try {
+                log(`Fetching news for category: ${category}`);
+                
+                // Use mock data for demo
+                if (CONFIG.mockNews) {
+                    state.articles = generateMockNews(category);
+                    log('Loaded mock news articles', state.articles.length);
+                    return state.articles;
+                }
+            } catch (error) {
+                log('Error fetching news:', error.message);
+                showToast('Error loading news. Using cached data.', 'error');
+                if (state.articles.length === 0) {
+                   state.articles = generateMockNews(category);
+                }
+            }
+            return state.articles;
+        }
+
+        // ===== RENDERING FUNCTIONS =====
+        function renderCategories() {
+            const navContainer = document.getElementById('categoryNav');
+            const sidebarContainer = document.getElementById('categoriesList');
+            
+            navContainer.innerHTML = CONFIG.categories.map(cat => 
+                `<button class="cat-btn ${state.currentCategory === cat.id ? 'active' : ''}" 
+                    data-category="${cat.id}" onclick="selectCategory('${cat.id}')">${cat.label}</button>`
+            ).join('');
+
+            sidebarContainer.innerHTML = CONFIG.categories.map(cat => `
+                <div class="sidebar-link ${state.currentCategory === cat.id ? 'active' : ''}" 
+                    style="border-left-color: ${state.currentCategory === cat.id ? 'var(--accent)' : 'transparent'}; 
+                           color: ${state.currentCategory === cat.id ? 'var(--accent)' : 'inherit'};" 
+                    onclick="selectCategory('${cat.id}')">
+                    <span>${cat.emoji}</span>
+                    <span>${cat.label.split(' ').slice(1).join(' ')}</span>
+                </div>
+            `).join('');
+        }
+
+        function renderArticles() {
+            const grid = document.getElementById('articlesGrid');
+            const filtered = state.articles.filter(article => {
+                if (!state.searchQuery) return true;
+                return article.title.toLowerCase().includes(state.searchQuery.toLowerCase()) ||
+                       (article.description && article.description.toLowerCase().includes(state.searchQuery.toLowerCase()));
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="empty-state">
+                    <div class="empty-icon">📰</div>
+                    <div class="empty-title">No articles found</div>
+                    <div class="empty-desc">Try a different search or category</div>
+                </div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(article => `
+                <div class="article-card" onclick="openArticle(${state.articles.indexOf(article)})">
+                    <img src="${article.urlToImage || 'https://picsum.photos/600/400?text=No+Image'}" 
+                         alt="${article.title}" class="article-image" onerror="this.src='https://picsum.photos/600/400?text=Image+Not+Found'">
+                    <div class="article-content">
+                        <div class="article-source">${article.source?.name || 'Unknown'}</div>
+                        <div class="article-title">${article.title}</div>
+                        <div class="article-desc">${article.description || 'No description available'}</div>
+                    </div>
+                    <div class="article-footer">
+                        <div class="article-time">${timeAgo(article.publishedAt)}</div>
+                        <div class="article-actions">
+                            <button class="article-btn ${isBookmarked(article) ? 'bookmarked' : ''}" 
+                                onclick="event.stopPropagation(); toggleBookmark(${state.articles.indexOf(article)})">
+                                ${isBookmarked(article) ? '🔖' : '🔍'}
+                            </button>
+                            <button class="article-btn" onclick="event.stopPropagation(); shareArticle(${state.articles.indexOf(article)})">📤</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            document.getElementById('articleCount').textContent = filtered.length;
+            document.getElementById('totalArticles').textContent = state.articles.length;
+            document.getElementById('statArticles').textContent = state.articles.length;
+            document.getElementById('statTopics').textContent = CONFIG.categories.length;
+        }
+
+        function openArticle(index) {
+            const article = state.articles[index];
+            const modal = document.getElementById('articleModal');
+            const isBookmarkedArticle = state.bookmarks.some(b => b.url === article.url);
+
+            modal.innerHTML = `
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <img src="${article.urlToImage || 'https://via.placeholder.com/800x300'}" alt="${article.title}" class="modal-image" onerror="this.src='https://via.placeholder.com/800x300'">
+                        <button class="modal-close-btn" onclick="closeArticle()">✕</button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="modal-source">${article.source?.name || 'Unknown Source'}</div>
+                        <h1 class="modal-title">${article.title}</h1>
+                        <div class="modal-meta">
+                            <span>📅 ${formatTime(article.publishedAt)}</span>
+                            <span>📍 ${article.source?.name || 'Unknown'}</span>
+                            <span>⏱️ ${timeAgo(article.publishedAt)}</span>
+                        </div>
+                        <div class="modal-text">${article.description || ''}</div>
+                        <div class="modal-text">${article.content || 'Click "Read Full Article" to view the complete content.'}</div>
+                        <div class="modal-actions">
+                            <button class="modal-read-btn" onclick="window.open('${article.url}', '_blank')">📖 Read Full Article</button>
+                            <button class="modal-bookmark-btn ${isBookmarkedArticle ? 'bookmarked' : ''}" onclick="toggleBookmark(${index})">
+                                ${isBookmarkedArticle ? '🔖 Saved' : '🔖 Save'}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            modal.classList.add('active');
+        }
+
+        function closeArticle() {
+            document.getElementById('articleModal').classList.remove('active');
+        }
+
+        function renderBookmarks() {
+            const list = document.getElementById('bookmarksList');
+            
+            if (state.bookmarks.length === 0) {
+                list.innerHTML = `<div class="empty-state" style="padding: 40px 10px;">
+                    <div class="empty-icon">🔖</div>
+                    <div class="empty-title">No saved articles</div>
+                    <div class="empty-desc">Bookmark articles to read them later</div>
+                </div>`;
+                document.getElementById('statSaved').textContent = '0';
+                return;
+            }
+
+            list.innerHTML = state.bookmarks.map((article, index) => `
+                <div class="bookmarked-article">
+                    <div class="bookmarked-article-title">${article.title}</div>
+                    <div class="bookmarked-article-source">${article.source?.name || 'Unknown'}</div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px;">
+                        <span style="font-size: 12px; color: var(--text-tertiary);">${timeAgo(article.publishedAt)}</span>
+                        <button style="background: none; border: none; color: var(--danger); cursor: pointer;" 
+                            onclick="removeBookmark(${index})">✕ Remove</button>
+                    </div>
+                </div>
+            `).join('');
+
+            document.getElementById('statSaved').textContent = state.bookmarks.length;
+        }
+
+        function renderTrending() {
+            const trendingList = document.getElementById('trendingList');
+            const trending = [...new Set(state.articles.map(a => a.source?.name))].slice(0, 5);
+
+            if (trending.length === 0) {
+                trendingList.innerHTML = '<div style="padding: 16px; color: var(--text-tertiary); font-size: 13px;">No trending topics yet</div>';
+                return;
+            }
+
+            trendingList.innerHTML = trending.map((source, index) => `
+                <div class="trending-item" onclick="searchNews('${source}')">
+                    <span class="trending-number">#${index + 1}</span>
+                    <span class="trending-text">${source}</span>
+                </div>
+            `).join('');
+        }
+
+        function renderTickerContent() {
+            if (state.articles.length > 0) {
+                const ticker = state.articles.slice(0, 5)
+                    .map(a => `🔴 ${a.title}`)
+                    .join(' • ');
+                document.getElementById('tickerText').textContent = ticker;
+            }
+        }
+
+        // ===== ACTION FUNCTIONS =====
+        async function selectCategory(categoryId) {
+            state.currentCategory = categoryId;
+            await fetchNews(categoryId);
+            renderCategories();
+            renderArticles();
+            renderTickerContent();
+            log(`Selected category: ${categoryId}`);
+        }
+
+        function isBookmarked(article) {
+            return state.bookmarks.some(b => b.url === article.url);
+        }
+
+        function toggleBookmark(index) {
+            const article = state.articles[index];
+            const existingIndex = state.bookmarks.findIndex(b => b.url === article.url);
+
+            if (existingIndex > -1) {
+                state.bookmarks.splice(existingIndex, 1);
+                showToast('Article removed from bookmarks');
+            } else {
+                state.bookmarks.push(article);
+                showToast('Article saved to bookmarks');
+            }
+
+            saveBookmarks();
+            renderBookmarks();
+            renderArticles();
+            log(`Bookmark toggled for: ${article.title}`);
+        }
+
+        function removeBookmark(index) {
+            state.bookmarks.splice(index, 1);
+            saveBookmarks();
+            renderBookmarks();
+            showToast('Article removed from bookmarks');
+        }
+
+        function saveBookmarks() {
+            localStorage.setItem('bookmarks', JSON.stringify(state.bookmarks));
+        }
+
+        function loadBookmarks() {
+            const saved = localStorage.getItem('bookmarks');
+            if (saved) {
+                state.bookmarks = JSON.parse(saved);
+                log('Loaded bookmarks', state.bookmarks.length);
+            }
+        }
+
+        function toggleBookmarks() {
+            document.getElementById('bookmarksOverlay').classList.toggle('active');
+            document.getElementById('bookmarksDrawer').classList.toggle('active');
+        }
+
+        function searchNews(query) {
+            state.searchQuery = query;
+            document.getElementById('sidebarSearch').value = query;
+            document.getElementById('rightSearch').value = query;
+            renderArticles();
+            log(`Search: ${query}`);
+        }
+
+        function shareArticle(index) {
+            const article = state.articles[index];
+            const text = `Check out this article: "${article.title}" via The Democratic India`;
+            const url = article.url;
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: article.title,
+                    text: text,
+                    url: url
+                });
+            } else {
+                shareApp('copy', url);
+            }
+        }
+
+        function shareApp(platform, customUrl = '') {
+            const url = customUrl || 'https://thedemocraticindia.com';
+            const text = 'Check out The Democratic India - India\'s Leading News Platform';
+
+            switch (platform) {
+                case 'twitter':
+                    window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`, '_blank');
+                    break;
+                case 'whatsapp':
+                    window.open(`https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}`, '_blank');
+                    break;
+                case 'facebook':
+                    window.open(`https://facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, '_blank');
+                    break;
+                case 'copy':
+                    navigator.clipboard.writeText(customUrl || url);
+                    showToast('Link copied to clipboard!');
+                    break;
+            }
+        }
+
+        // ===== UI INTERACTIONS =====
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('headerClock').textContent = '🕐 ' + now.toLocaleTimeString('en-IN');
+            document.getElementById('timeDisplay').textContent = now.toLocaleTimeString('en-IN');
+            
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('dateDisplay').textContent = now.toLocaleDateString('en-IN', options);
+        }
+
+        function toggleTheme() {
+            state.theme = state.theme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', state.theme);
+            localStorage.setItem('theme', state.theme);
+            document.getElementById('themeBtn').textContent = state.theme === 'dark' ? '☀️ Light' : '🌙 Dark';
+            log(`Theme changed to: ${state.theme}`);
+        }
+
+        function changeFontSize(delta) {
+            state.currentFontSize = Math.max(12, Math.min(24, state.currentFontSize + delta));
+            document.documentElement.style.setProperty('--fs-base', state.currentFontSize + 'px');
+            localStorage.setItem('fontSize', state.currentFontSize);
+            log(`Font size changed to: ${state.currentFontSize}px`);
+        }
+
+        function updateRefreshTimer() {
+            state.refreshCountdown--;
+            const minutes = Math.floor(state.refreshCountdown / 60);
+            const seconds = state.refreshCountdown % 60;
+            document.getElementById('refreshTimer').textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+
+            if (state.refreshCountdown <= 0 && state.autoRefresh) {
+                refreshNews();
+            }
+        }
+
+        async function refreshNews() {
+            renderTrending();
+            await fetchNews(state.currentCategory);
+            renderArticles();
+            renderTickerContent();
+            state.refreshCountdown = 300;
+            showToast('News refreshed!');
+            log('News refreshed');
+        }
+
+        // ===== EVENT LISTENERS =====
+        document.getElementById('fontDecrease').addEventListener('click', () => changeFontSize(-1));
+        document.getElementById('fontIncrease').addEventListener('click', () => changeFontSize(1));
+        document.getElementById('bookmarksBtn').addEventListener('click', toggleBookmarks);
+        document.getElementById('helpBtn').addEventListener('click', () => document.getElementById('kbHint').classList.toggle('active'));
+        document.getElementById('themeBtn').addEventListener('click', toggleTheme);
+        document.getElementById('refreshBtn').addEventListener('click', refreshNews);
+        document.getElementById('autoRefreshBtn').addEventListener('click', () => {
+            state.autoRefresh = !state.autoRefresh;
+            document.getElementById('autoRefreshBtn').classList.toggle('active');
+            document.getElementById('autoRefreshBtn').textContent = state.autoRefresh ? '⏸ Auto' : '▶ Auto';
+        });
+
+        document.getElementById('sidebarSearch').addEventListener('input', (e) => searchNews(e.target.value));
+        document.getElementById('rightSearch').addEventListener('input', (e) => searchNews(e.target.value));
+
+        document.getElementById('bookmarksOverlay').addEventListener('click', toggleBookmarks);
+        document.getElementById('articleModal').addEventListener('click', (e) => {
+            if (e.target.id === 'articleModal') closeArticle();
+        });
+
+        document.getElementById('backToTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', (e) => {
+            if (e.target.tagName === 'INPUT') return;
+
+            if (e.ctrlKey && e.key === 'k') {
+                e.preventDefault();
+                document.getElementById('sidebarSearch').focus();
+            } else if (e.key === 'b') {
+                toggleBookmarks();
+            } else if (e.key === 't') {
+                toggleTheme();
+            } else if (e.key === '?') {
+                document.getElementById('kbHint').classList.toggle('active');
+            } else if (e.key === 'Escape') {
+                closeArticle();
+                document.getElementById('kbHint').classList.remove('active');
+            }
+        });
+
+        // Back to top button visibility
+        window.addEventListener('scroll', () => {
+            const btn = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+
+        // ===== INITIALIZATION =====
+        async function init() {
+            log('Initializing application...');
+
+            // Load saved data
+            loadBookmarks();
+            
+            // Restore theme
+            document.documentElement.setAttribute('data-theme', state.theme);
+            document.getElementById('themeBtn').textContent = state.theme === 'dark' ? '☀️ Light' : '🌙 Dark';
+
+            // Restore font size
+            const savedFontSize = localStorage.getItem('fontSize');
+            if (savedFontSize) {
+                state.currentFontSize = parseInt(savedFontSize);
+                document.documentElement.style.setProperty('--fs-base', state.currentFontSize + 'px');
+            }
+
+            // Render UI
+            renderCategories();
+            await fetchNews('top');
+            renderArticles();
+            renderTrending();
+            renderBookmarks();
+            
+            renderTickerContent();
+
+            // Start timers
+            setInterval(updateClock, 1000);
+            setInterval(updateRefreshTimer, 1000);
+            updateClock();
+
+            log('Application initialized successfully');
+            showToast('Welcome to The Democratic India!');
+        }
+
+        // Start the app when DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    </script>
+</body>
+</html>
